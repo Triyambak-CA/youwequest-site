@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Year-End Regulatory Brief 2026 - YouWe Quest LLP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@200;400;500;600;800&display=swap" rel="stylesheet">
+<script>(function(){var t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);})()</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --bg:#FBFAF7; --ink:#141412; --txt:#45443E; --mut:#8A867C; --faint:#C9C5B8;
+  --line:#E4E1D8; --line2:#EDEBE3; --red:#D6301C; --gold:#B8963E;
+  --hover:rgba(0,0,0,0.025);
+}
+[data-theme="dark"]{
+  --bg:#111110; --ink:#ECEAE4; --txt:#B9B6AC; --mut:#8F8C82; --faint:#3F3D37;
+  --line:#2E2C28; --line2:#26241F; --red:#FF5A40;
+  --hover:rgba(255,255,255,0.03);
+}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:'Archivo',Helvetica,Arial,sans-serif;
+  font-size:14px; line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  transition:background .25s,color .25s;
+}
+
+/* ── sticky nav ── */
+.nav{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid var(--line);transition:background .25s}
+.nav-in{max-width:880px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:16px}
+.nav-brand{font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav-brand::before{content:'';display:inline-block;width:8px;height:8px;background:var(--gold);margin-right:9px;vertical-align:baseline}
+.nav-back{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--mut);text-decoration:none;transition:color .15s}
+.nav-back:hover{color:var(--ink)}
+.nav-meta{margin-left:auto;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+.theme-toggle{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:7px;border:1px solid var(--line);background:transparent;cursor:pointer;color:var(--mut);transition:all .2s;flex-shrink:0;padding:0}
+.theme-toggle:hover{border-color:var(--red);color:var(--red)}
+.theme-toggle svg{width:14px;height:14px}
+@media(max-width:560px){.nav-meta{display:none}}
+
+/* ── page ── */
+.page{max-width:880px;margin:0 auto;padding:44px 24px 90px}
+
+/* masthead */
+.mast-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.mast-id{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mut)}
+.mast-id b{color:var(--ink);font-weight:600}
+.h1{font-weight:200;font-size:clamp(38px,6vw,54px);letter-spacing:-0.03em;line-height:0.98;margin-top:26px}
+.h1 b{font-weight:800}
+.meta{display:flex;gap:36px;flex-wrap:wrap;margin-top:22px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.m{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--mut)}
+.m b{display:block;font-size:20px;font-weight:600;letter-spacing:-0.01em;color:var(--ink);text-transform:none;margin-top:3px}
+.m b.red{color:var(--red)}
+
+/* tabs */
+.tabs{display:flex;gap:26px;margin-top:18px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:10.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600}
+.tab{cursor:pointer;color:var(--mut);padding-bottom:4px;background:none;border:none;font:inherit;letter-spacing:inherit;text-transform:inherit;transition:color .15s}
+.tab:hover{color:var(--ink)}
+.tab.on{color:var(--ink);border-bottom:2px solid var(--red)}
+
+/* views */
+.view{display:none;padding-top:8px}
+.view.on{display:block;animation:fadeUp .3s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── summary: numbered index ── */
+.item{display:grid;grid-template-columns:88px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.num{font-weight:200;font-size:44px;letter-spacing:-0.03em;line-height:1;color:var(--faint)}
+.num.lead{color:var(--ink)}
+.kick{font-size:9.5px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--mut);margin-bottom:7px}
+.kick span{color:var(--red)}
+.it{font-size:17.5px;font-weight:600;letter-spacing:-0.015em;line-height:1.3;margin-bottom:7px}
+.ib{font-size:13px;line-height:1.62;color:var(--txt);max-width:600px}
+.ib b{font-weight:600;color:var(--ink)}
+.src{display:inline-block;font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--mut);text-decoration:none;border-bottom:1px solid var(--line);margin-top:9px;padding-bottom:1px;transition:color .15s,border-color .15s}
+.src:hover{color:var(--red);border-color:var(--red)}
+@media(max-width:600px){.item{grid-template-columns:56px 1fr;gap:14px}.num{font-size:30px}}
+
+/* ── clauses ── */
+.secline{font-size:10px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;margin:30px 0 4px;display:flex;gap:12px;align-items:center;color:var(--ink)}
+.secline::after{content:'';flex:1;height:1px;background:var(--ink)}
+.secline .mut{color:var(--mut)}
+.secline .red{color:var(--red)}
+.cl{display:grid;grid-template-columns:88px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line2)}
+.cl.last{border-bottom:none}
+.cl-n{font-size:11.5px;font-weight:600;color:var(--mut)}
+.cl-lab{font-size:8.5px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--mut);margin-top:3px}
+.cl-lab.red{color:var(--red)}
+.cl-t{font-size:13px;line-height:1.62;color:var(--txt);max-width:620px}
+.cl-t b{font-weight:600;color:var(--ink)}
+.cl-t .red{color:var(--red);font-weight:600}
+.cl-li{position:relative;padding-left:14px;margin-bottom:6px}
+.cl-li:last-child{margin-bottom:0}
+.cl-li::before{content:'-';position:absolute;left:0;color:var(--mut)}
+@media(max-width:600px){.cl{grid-template-columns:70px 1fr;gap:12px}}
+
+/* ── action register: countdown board ── */
+.cd-hd{display:grid;grid-template-columns:96px 1fr 150px 52px;gap:16px;border-bottom:2px solid var(--ink);padding:18px 0 9px}
+.cd-hd span{font-size:9px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--mut)}
+.cd-hd span:last-child{text-align:right}
+.cd{display:grid;grid-template-columns:96px 1fr 150px 52px;gap:16px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
+.cd:hover{background:var(--hover)}
+.cd-date{font-size:15px;font-weight:600;letter-spacing:-0.01em}
+.cd-what{font-size:12.5px;line-height:1.5;color:var(--txt)}
+.cd-bar{height:4px;background:var(--line2);position:relative}
+.cd-bar i{position:absolute;inset:0 auto 0 0;background:var(--mut)}
+.cd-bar i.hot{background:var(--red)}
+.cd-t{font-size:11.5px;font-weight:600;color:var(--mut);text-align:right}
+.cd-t.hot{color:var(--red)}
+.cd-note{margin-top:22px;font-size:12px;color:var(--mut);line-height:1.6;max-width:640px}
+.cd-note b{font-size:9px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;display:block;margin-bottom:4px;color:var(--mut)}
+@media(max-width:640px){
+  .cd-hd{grid-template-columns:82px 1fr 52px}
+  .cd-hd span:nth-child(3){display:none}
+  .cd{grid-template-columns:82px 1fr 52px}
+  .cd-bar{display:none}
+}
+
+/* footer */
+.foot{margin-top:56px;padding-top:16px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--mut)}
+.foot b{color:var(--ink);font-weight:600}
+.mo{margin-top:34px}.mo h3{font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:8px;margin:0}.ml{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.55;color:var(--txt)}.ml .d{font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);padding-top:3px}.ml a{color:var(--mut);font-size:10px;text-decoration:none;border-bottom:1px solid var(--line);margin-left:6px;white-space:nowrap}.ml a:hover{color:var(--red)}</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="nav-brand" href="../../index.html">YouWe Quest LLP</a>
+    <a class="nav-back" href="../../updates/index.html">← All updates</a>
+    <div class="nav-meta">YE · 13 Sep - 29 Dec 2026</div>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+      <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<div class="page">
+<div class="mast-top">
+  <div class="mast-id"><b>YouWe Quest LLP</b> · Chartered Accountants</div>
+  <div class="mast-id">Ref <b>YWQ/2026/W38-W53</b> · 29 December 2026 · Dear Reader,</div>
+</div>
+<h1 class="h1">Year-End<br><b>Regulatory Brief</b></h1>
+<div class="meta">
+  <div class="m">Window<b>13 Sep - 29 Dec 2026</b></div>
+  <div class="m">Items<b>21</b></div>
+  <div class="m">Dates ahead<b class="red">10</b></div>
+  <div class="m">Quiet<b>MCA</b></div>
+</div>
+<div class="tabs">
+  <button class="tab on" data-v="brief">Brief</button>
+  <button class="tab" data-v="clauses">Technical Reference</button>
+  <button class="tab" data-v="actions">Action Register</button>
+</div>
+<div class="view on" id="v-brief">
+  <div class="item">
+    <div class="num lead">01</div>
+    <div>
+      <div class="kick">Dates this week · 30 and 31 December 2026 · <span>Still ahead</span></div>
+      <div class="it">Six filing dates fall on 30 and 31 December</div>
+      <div class="ib"><b>30 December:</b> Form 141, the single challan-cum-statement for tax deducted in November on rent, property purchases, professional payments and virtual digital asset transfers (it replaces Forms 26QB, 26QC, 26QD and 26QE; rule 219(5) counts thirty days from the end of the month of deduction; the e-Filing portal shows 31 December). <b>31 December:</b> belated income tax return for AY 2026-27; the FAST-DS Form 1 window closes; GSTR-9 and GSTR-9C for FY 2025-26 (rule 80; the GSTN news list, newest entry 1 December, shows no extension); the MCA fee waiver for AOC-4 and related forms for FY 2025-26 ends, with the DSC-signed PDF uploaded by then; ICAI peer review Phase IV starts (item 15).</div>
+      <a class="src" href="https://www.incometax.gov.in/iec/foportal/" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num lead">02</div>
+    <div>
+      <div class="kick">MCA · General Circular 05/2026, 24 Oct 2026 · <span>31 Dec 2026 and 31 Jan 2027</span></div>
+      <div class="it">MCA waives additional fees: AOC-4 family to 31 December, MGT-7 and MGT-7A to 31 January 2027</div>
+      <div class="ib">For FY 2025-26, companies may file <b>AOC-4</b> (and its CFS, XBRL and NBFC Ind AS versions) up to <b>31 December 2026</b> and <b>MGT-7 or MGT-7A</b> up to <b>31 January 2027</b> without additional fees. The circular does <b>not</b> extend the time for holding the AGM: a company that missed its AGM date is still in default. A form filed after these dates pays all fees, including additional fees, from the date it was actually due.</div>
+      <a class="src" href="https://www.mca.gov.in/content/mca/global/en/home.html" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">03</div>
+    <div>
+      <div class="kick">GST · CBIC Instruction 02/2026-GST, 30 Oct 2026, and Circulars 257 to 264/2026-GST, 26 Oct 2026</div>
+      <div class="it">CBIC stops GST arrests and sets a Rs 10,000 floor for show-cause notices, ahead of the law change</div>
+      <div class="ib">Instruction 02/2026-GST tells Central GST officers that, until the Act is amended (the Council's date is <b>1 April 2027</b>), <b>no further arrests</b> may be made; a vehicle may be intercepted only on specific intelligence authorised by an officer <b>not below Joint Commissioner</b>, who records the reasons; goods in transit are not to be confiscated under section 130; and <b>no show-cause notice</b> is to be issued where the amount is <b>below Rs 10,000</b> (all taxes and cess together). It binds CBIC's own formations; the Council's copy goes to the States to follow. The same week CBIC issued eight circulars (257 to 264): registration documents, demand and adjudication, appeal pre-deposit, input service distributors, section 17(4) credit for banks, motor-vehicle agents, export payments, and <b>circular 264: the omission of rule 96(10) applies retrospectively from 23 October 2017</b>.</div>
+      <a class="src" href="https://cbic-gst.gov.in/" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">04</div>
+    <div>
+      <div class="kick">GST · Central GST (Amendment) Bill 2026 and companion IGST and UTGST Bills · <span>Passed by Parliament, 24 and 28 Dec 2026</span></div>
+      <div class="it">Parliament has passed the GST amendment Bills that remove arrest powers and raise the prosecution limit</div>
+      <div class="ib">The Central GST (Amendment) Bill 2026 (Bill 163), with the Integrated GST (Bill 164) and Union Territory GST (Bill 165) companions, was introduced in the Lok Sabha on 21 December, <b>passed by the Lok Sabha on 24 December and by the Rajya Sabha on 28 December</b>. It gives effect to the 57th Council's recommendations (item 09). <b>Arrest:</b> section 69 is omitted. <b>Prosecution (section 132):</b> today prosecution starts at Rs 1 crore for the invoice offence and Rs 2 crore for the others, with the heaviest tier (up to five years) above Rs 5 crore. The Bill removes the lowest tier and moves the middle tier up, so prosecution starts at <b>Rs 5 crore</b> (the Council's figure, Rs 1 crore to Rs 5 crore); the top tier starts at <b>Rs 10 crore</b> instead of Rs 5 crore, and the middle tier (Rs 5 crore to Rs 10 crore) carries up to two years, down from three. The six-month minimum jail term goes, and fine alone becomes possible. Notices below Rs 10,000 are closed under clause 36, and confiscation of goods in transit under section 130 stops. <b>Start:</b> the Act itself says it comes into force on <b>1 April 2027</b>, once the President assents. Until then CBIC's instruction (item 03) is the interim position.</div>
+      <a class="src" href="https://prsindia.org/files/bills_acts/bills_parliament/2026/CGST_(A)_Bill_2026.pdf" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">05</div>
+    <div>
+      <div class="kick">RBI · Monetary Policy Committee, 4 Dec 2026, and CRR notification of 9 Oct 2026 · <span>In force</span></div>
+      <div class="it">Policy repo rate is now 6.00 per cent, up 50 basis points on 4 December</div>
+      <div class="ib">The Monetary Policy Committee raised the policy repo rate by <b>50 bps to 6.00 per cent</b> on 4 December, keeping the stance of calibrated tightening. The standing deposit facility rate is 5.75 per cent; the marginal standing facility rate and the Bank Rate are 6.25 per cent. Banks' floating-rate loans linked to the repo rate will reprice. In October the Reserve Bank had also raised the minimum daily cash reserve (CRR) maintenance from 90 to <b>99 per cent</b> of the requirement from the fortnight beginning 16 October.</div>
+      <a class="src" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">06</div>
+    <div>
+      <div class="kick">GST · Notification 04/2026-Central Tax, 26 Oct 2026 · <span>From 1 Jan 2027</span></div>
+      <div class="it">E-invoicing extends to reverse-charge purchases from 1 January 2027</div>
+      <div class="ib">E-invoicing now covers two reverse-charge document types: <b>RCMDOM</b> (domestic purchases from unregistered suppliers) and <b>RCMIMP</b> (import of services). It applies from <b>1 January 2027</b> to taxpayers with aggregate turnover of <b>Rs 5 crore and above</b>. GSTN opened production use on 15 December, and voluntary use runs to 31 December. A client in this band must raise the e-invoice for each such self-invoice from the first working day of 2027.</div>
+      <a class="src" href="https://services.gst.gov.in/services/advisory/advisoryandreleases" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">07</div>
+    <div>
+      <div class="kick">GST · GSTN advisory 687 · <span>From 1 Jan 2027</span></div>
+      <div class="it">E-way bill numbers change format from 1 January 2027</div>
+      <div class="ib">GSTN has announced a change in the numbering format of e-way bills from <b>1 January 2027</b>. Software that stores, validates or prints the e-way bill number against the old format needs an update before that date. Transporters and large consignors should test early.</div>
+      <a class="src" href="https://services.gst.gov.in/services/advisory/advisoryandreleases" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">08</div>
+    <div>
+      <div class="kick">GST · Notification 05/2026-Central Tax and Circular 257/03/2026-GST, 26 Oct 2026</div>
+      <div class="it">Registration is overhauled: new REG-01, simplified route and tighter bank-account rules</div>
+      <div class="ib">A revised <b>FORM GST REG-01</b> (notified 26 October) adds categories (including a One Person Company), the SEZ identifier, <b>s.9(5) e-commerce operators</b>, up to <b>10 bank accounts</b> and the DIN of designated partners of an LLP. The portal validates CIN and LLPIN online. A simplified route under <b>rule 14A</b> and related changes to amendment (rules 19 and 21), cancellation and composition were added through the autumn advisories.</div>
+      <a class="src" href="https://services.gst.gov.in/services/advisory/advisoryandreleases" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">09</div>
+    <div>
+      <div class="kick">GST Council · 57th meeting, 8 Oct 2026 · <span>Recommendations only</span></div>
+      <div class="it">GST Council, 8 October: recommendations, now carried by the amendment Bills</div>
+      <div class="ib">The 57th Council meeting was held on <b>8 October 2026</b>. Its recommendations include removing the arrest provisions, raising the floor for prosecution from <b>Rs 1 crore to Rs 5 crore</b> (the Bills passed on 24 and 28 December now carry this: see item 04), cutting the maximum general penalty from Rs 25,000 to Rs 10,000, and easier registration for small e-commerce sellers and more automated refunds. These were <b>recommendations</b>. The arrest, prosecution and notice-floor points are now in the Bills (item 04); the penalty and e-commerce points have not been found in any notified text. The date and the figures are from the Ministry of Finance's own press release of 8 October, and the Council's website gives the meeting date as 08.10.2026.</div>
+      <a class="src" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">10</div>
+    <div>
+      <div class="kick">RBI / FEMA · FEMA 23(R)/2026-RB, in force 1 Oct 2026; amended 2 Nov 2026 · <span>In force</span></div>
+      <div class="it">New export and import regulations: the services exporter's declaration, and the Rs 10 lakh relief</div>
+      <div class="ib">The Export and Import of Goods and Services Regulations, 2026 have applied since <b>1 October 2026</b>. An amendment of <b>2 November 2026</b>, effective from 1 October, adds the <b>resident individual</b>: such an exporter of services is deemed to have filed the EDF by giving payment details to the Authorised Dealer. Any other exporter is deemed to have filed it if the inward remittance is <b>not more than Rs 10 lakh</b>. Regulation 18(1)(d), on imports of services, is also changed.</div>
+      <a class="src" href="https://www.rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=13750" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">11</div>
+    <div>
+      <div class="kick">RBI / FEMA · A.P. (DIR Series) Circulars 25, 26, 27 and 30, 10 Oct to 3 Dec 2026</div>
+      <div class="it">Forward-cover charges: a Forex Exchange Rate Risk charge, with micro and small enterprises exempt</div>
+      <div class="ib">Circulars 26 and 27 (October) set the <b>FERR</b> at 20 per cent of the INR notional for an Authorised Dealer's own hedging, and limit Non-Deliverable Derivative Contracts (NDDCs) offered to non-residents to a stated purpose. Circular <b>30</b> (3 December) exempts <b>micro and small enterprises</b> on INR forex derivatives. Others pay FERR on all INR purchase contracts regardless of amount, for contracts entered after 3 December.</div>
+      <a class="src" href="https://rbi.org.in/Scripts/BS_ApCircularsDisplay.aspx" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">12</div>
+    <div>
+      <div class="kick">RBI / FEMA · A.P. (DIR Series) Circular 31, 4 Dec 2026 · <span>Debt investment</span></div>
+      <div class="it">Non-resident debt investment gets one Single Access Route; the 15% limit and VRR are withdrawn</div>
+      <div class="ib">The Non-resident Investment in Debt Instruments Directions, 2026 create a <b>Single Access Route</b> for corporate debt. The 15 per cent limit, the issue-wise limit and the minimum residual maturity are withdrawn, and the <b>Voluntary Retention Route</b> is withdrawn for new investment, with existing commitments continuing. NRIs and OCIs may buy FPI-eligible debt on a repatriation basis without limit or FPI registration. The matching FEMA amendment (Debt Instruments Fifth Amendment, 4 December) is in force from publication.</div>
+      <a class="src" href="https://rbi.org.in/Scripts/BS_ApCircularsDisplay.aspx" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">13</div>
+    <div>
+      <div class="kick">RBI / FEMA · A.P. (DIR Series) Circular 32, 29 Dec 2026 · <span>By 15 Jan 2027</span></div>
+      <div class="it">Authorised Persons must publish customer-service disclosures on their websites by 15 January 2027</div>
+      <div class="ib">Banks and other Authorised Persons must put disclosures on their websites <b>by 15 January 2027</b>: documentation, approval process, charges, timelines and escalation for FEMA transactions. Circular 32 also says no charge may be levied for delays in FEMA compliance, and forex branches must have helpdesks. For clients, it is a written route to complain when a remittance stalls.</div>
+      <a class="src" href="https://rbi.org.in/Scripts/BS_ApCircularsDisplay.aspx" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">14</div>
+    <div>
+      <div class="kick">SEBI · Settlement of Administrative and Civil Proceedings Regulations, 2026 · <span>Fresh applications to 4 Feb 2027</span></div>
+      <div class="it">A new SEBI settlement scheme is in force; fresh applications close on 4 February 2027</div>
+      <div class="ib">The Regulations were notified on <b>7 October 2026</b> and took effect on <b>7 November 2026</b>. A fresh application, for a matter where no application was earlier filed, rejected, returned or withdrawn under the 2018 Regulations, must be filed within <b>90 days of 7 November</b>, that is by <b>4 February 2027</b>, as SEBI's own FAQ states. A monetary fast track covers settlements up to <b>Rs 10 lakh</b>.</div>
+      <a class="src" href="https://www.sebi.gov.in/sebi_data/faqfiles/nov-2026/1793959419974.pdf" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">15</div>
+    <div>
+      <div class="kick">ICAI · Peer Review Phase IV announcement, 24 Dec 2026 · <span>Mandatory from 31 Dec 2026</span></div>
+      <div class="it">Peer review turns mandatory for larger attest firms from 31 December 2026; new Guidelines from 1 January 2027</div>
+      <div class="ib">ICAI has announced that Phase IV of the peer review mandate takes effect from <b>31 December 2026</b>, with no extension. A valid peer review certificate is needed at both acceptance and signing, for firms with <b>3 or more partners</b> doing attest work, and for public sector bank branch audits. The <b>Peer Review Guidelines, 2026</b> apply from <b>1 January 2027</b>.</div>
+      <a class="src" href="https://resource.cdn.icai.org/95577prbphase4.pdf" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">16</div>
+    <div>
+      <div class="kick">Direct Tax · Notification 161/2026 (Eleventh Amendment) and 162/2026 · <span>In force</span></div>
+      <div class="it">Non-resident treaty relief: Rule 75 and Forms 41/41A are revised</div>
+      <div class="ib">The Eleventh Amendment Rules (Notification 161/2026) revise <b>Rule 75</b> and Forms 41 and 41A, which a non-resident uses to claim treaty relief on tax deducted at source. A companion order (162/2026, a Removal of Difficulties order) deals with Rule 75 verification for AY 2026-27 and earlier. The summary is from the e-Filing portal's own news item; the CBDT notification itself is not read.</div>
+      <a class="src" href="https://www.incometax.gov.in/iec/foportal/latest-news" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">17</div>
+    <div>
+      <div class="kick">Direct Tax · DGIT (Systems) Notifications 4 and 5 of 2026 · <span>New reporting forms</span></div>
+      <div class="it">New reporting forms: Form 166 for financial accounts and Form 167 for crypto-assets</div>
+      <div class="ib">Notification 4 of 2026 (24 December) creates <b>Form 166</b>, the Statement of Reportable Account under <b>s.508</b>. FATCA and CRS reporting for calendar year 2025 and earlier stays under the 1961 Act. Notification 5 of 2026 creates <b>Form 167</b>, a crypto-asset statement under <b>s.509</b> and <b>rule 243</b>. Reporting entities should read both before their next reporting cycle.</div>
+      <a class="src" href="https://www.incometaxindia.gov.in/notifications" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">18</div>
+    <div>
+      <div class="kick">Direct Tax · Notification 153/2026 · <span>AY 2026-27</span></div>
+      <div class="it">Transfer pricing tolerance range: 1 per cent for wholesale trading, 3 per cent otherwise</div>
+      <div class="ib">For AY 2026-27 the tolerance range for the arm's length price is <b>1 per cent</b> for wholesale trading and <b>3 per cent</b> in other cases. This decides whether a small gap between the transacted price and the arm's length price needs an adjustment.</div>
+      <a class="src" href="https://www.incometax.gov.in/iec/foportal/latest-news" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">19</div>
+    <div>
+      <div class="kick">Direct Tax · Notification 120/2026 (Fourth Amendment Rules), 17 Sep 2026 · <span>By 31 Mar 2027</span></div>
+      <div class="it">Valuers and practitioners: the migration filing moves to 31 March 2027</div>
+      <div class="ib">Rule 246(4) and rule 256(4) now say <b>31 March 2027</b> in place of 30 September 2026. A person already registered as a valuer under the Wealth-tax Act, 1957, or as an income-tax practitioner, who held a valid certificate on 31 March 2026, continues to be registered under the 2025 Act but must update details on <b>Form 169</b> (the form the rule names for valuers; the practitioner rule names its own form) by that date. The application is free of fee.</div>
+      <a class="src" href="https://www.incometaxindia.gov.in/documents/d/guest/notification-no-120-2026-pdf" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">20</div>
+    <div>
+      <div class="kick">Direct Tax · DGIT (Systems) Notification 3 of 2026 · <span>By 30 Apr 2027</span></div>
+      <div class="it">Form 98: the next statement is due 30 April 2027 for declarations received to 31 March</div>
+      <div class="ib">A person who receives a declaration in Form 97 for a transaction listed in rule 159 must furnish <b>Form 98</b> online. Declarations received up to 31 March are reported by <b>30 April</b>. The first window (to 30 September) closed on 31 October 2026. Existing Form 61 registrants need not register again.</div>
+      <a class="src" href="https://www.incometaxindia.gov.in/documents/d/guest/notificationno-3-of-2026-1-pdf" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">21</div>
+    <div>
+      <div class="kick">Labour · EPFO wage ceiling, from 17 Sep 2026 · <span>In force</span></div>
+      <div class="it">EPFO mandatory coverage ceiling rises from Rs 15,000 to Rs 25,000 a month</div>
+      <div class="ib">PIB reports a Cabinet decision, and several PIB releases and a Labour Ministry FAQ confirm it: the wage ceiling for mandatory EPFO coverage is <b>Rs 25,000</b> from <b>17 September 2026</b>. The notification (S.O. 5109(E)) and the EPFO site are not read, and it is not confirmed whether the contribution wage base and the Employees' Pension Scheme cap also moved. Treat those two points as open.</div>
+      <a class="src" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310973" target="_blank">Source ↗</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num"></div>
+    <div>
+      <div class="kick">Open points</div>
+      <div class="it">This issue is read to 29 December; later changes come separately</div>
+      <div class="ib">Dates already passed are left out. Read from official pages up to <b>29 December 2026</b>; anything issued after that is not in this issue. <b>Not confirmed from official text:</b> the revised-return window under the Finance Act 2026; the EPFO wage-base point; the UPI charge start date; CBIC's and MCA's own copies of their circulars, which are not read on their own sites (read in published copies and marked so); and the PDFs of most CBDT notifications, which are read only through official listings and summaries. No court rulings are included.</div>
+    </div>
+  </div>
+  <div class="mo">
+  <div style="font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-top:30px;color:var(--ink)">Everything else, by month</div>
+  <div class="mo"><h3>September 2026 (from the 13th)</h3>
+    <div class="ml"><div class="d">Payments</div><div>14-15 Sep: UPI merchant discount rate of 0.4 per cent above Rs 2,000, with flat or reduced rates for named sectors (PIB release 2310586). The start date is not stated in the release and we could not confirm it from official text.<a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">DT</div><div>Notification 121/2026, in force 1 Oct: Form 141 (which replaced 26QB to 26QE) gains a route for a buyer of property from a non-resident.<a href="https://www.incometaxindia.gov.in/documents/d/guest/notification-no-121-2026-pdf" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">RBI</div><div>18 Sep: six KYC Amendment Directions let banks accept overseas-certified copies for FPIs as well as NRIs and PIOs.<a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13699&Mode=0" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">ICAI</div><div>Guidance Note on Report under s.92E (2026 Edition); Handbook on E-Way Bills (5 Oct).<a href="https://publication.icai.org/publication/1149" target="_blank">Source ↗</a></div></div>
+  </div>
+  <div class="mo"><h3>October 2026</h3>
+    <div class="ml"><div class="d">GST</div><div>1 Oct: Multistate Registration tab added to the GST portal (advisory 674).<a href="https://services.gst.gov.in/services/advisory/advisoryandreleases" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">GST</div><div>8 Oct: GSTR-9 and GSTR-9C for FY 2025-26 enabled (advisory 677).<a href="https://services.gst.gov.in/services/advisory/advisoryandreleases" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">RBI</div><div>1 Oct: A.P. Circulars 23 and 24, bank-facing (Form A2 guidelines, NRD return to CIMS Sankalan).<a href="https://rbi.org.in/Scripts/BS_ApCircularsDisplay.aspx" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">RBI</div><div>23 Oct: A.P. Circular 28 delegates compounding of overseas-investment and lending contraventions to Regional Offices.<a href="https://rbi.org.in/Scripts/BS_ApCircularsDisplay.aspx" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">SEBI</div><div>7 Oct: Settlement Regulations notified (see above).<a href="https://www.sebi.gov.in/sebi_data/faqfiles/nov-2026/1793959419974.pdf" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">DT</div><div>Rule 281A and Form 173A (Notification 137/2026, Seventh Amendment); Form 161 revised for penalty waiver under s.440(2) (Notification 134/2026).<a href="https://www.incometax.gov.in/iec/foportal/latest-news" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">DT</div><div>28 Sep: CBDT Circular 7/2026 moved the audit and return dates. All dates in it have passed.<a href="https://www.incometaxindia.gov.in/documents/d/guest/circular-7-2026-pdf" target="_blank">Source ↗</a></div></div>
+  </div>
+  <div class="mo"><h3>November 2026</h3>
+    <div class="ml"><div class="d">SEBI</div><div>7 Nov: Settlement Regulations in force. 4 Nov: KYC for individual non-resident clients. 11 Nov: FATCA/CRS reporting moved to the 2025 Act. 25 Nov: KYC Registration Agencies simplified. 27 Nov: FPIs in exchange-traded commodity derivatives.<a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">DT</div><div>Rules 281B, 281C and 281D with Forms 173B, 173C and 173D (Notifications 156 and 167/2026); Rule 189A and Form 112A for merger of non-profits (139/2026).<a href="https://www.incometax.gov.in/iec/foportal/latest-news" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">DT</div><div>Form 180A and Rule 288A for the NDB (Notifications 155 and 166/2026); TDS exemptions for NDB, IRRI and IFSC aircraft-leasing dividends (136, 138, 141/2026).<a href="https://www.incometaxindia.gov.in/notifications" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">ICAI</div><div>28 Nov: Ind AS independent validation report format. 2 Nov: Exposure Draft of ICAI Valuation Standards 2026.<a href="https://www.icai.org/category/announcements" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">FEMA</div><div>2 Nov: second amendment to FEMA 23(R) (see above).<a href="https://www.rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=13750" target="_blank">Source ↗</a></div></div>
+  </div>
+  <div class="mo"><h3>December 2026</h3>
+    <div class="ml"><div class="d">GST</div><div>Late Nov to Dec: RFD-01 enhancements (691) and Metro Rail as a transport mode from 1 Nov (689).<a href="https://services.gst.gov.in/services/advisory/advisoryandreleases" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">RBI</div><div>3 Dec: no FERR for MSEs (Circular 30). 4 Dec: debt directions (Circular 31). 29 Dec: customer disclosures (Circular 32).<a href="https://rbi.org.in/Scripts/BS_ApCircularsDisplay.aspx" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">SEBI</div><div>9 Dec: merchant bankers' deadline moved to 30 June 2027. 16 Dec: Electronic Gold Receipts. 18 Dec: Common Advertisement Code. 23 Dec: funds deployment by clearing corporations. 24 Dec: consultation on trading-window closure for all UPSI.<a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">DT</div><div>24 Dec: Form 166 (Notification 4 of 2026). Montenegro DTAA notification of 2009 rescinded (165/2026). Section 47(xx) Sakhalin-1 (148/2026).<a href="https://www.incometaxindia.gov.in/notifications" target="_blank">Source ↗</a></div></div>
+    <div class="ml"><div class="d">ICAI</div><div>28 Dec: Draft Bank Branch Auditors' Panel for 2026-27 (MEF). 21 Dec: May 2027 exam schedule.<a href="https://www.icai.org/category/announcements" target="_blank">Source ↗</a></div></div>
+  </div>
+  </div>
+</div>
+<div class="view" id="v-clauses">
+  <div class="secline">Item 01 · Six filing dates fall on 30 and 31 December <span class="mut">· DT</span></div>
+  <div class="cl"><div><div class="cl-n">01.1</div><div class="cl-lab">Belated return</div></div><div class="cl-t">e-Filing portal home calendar, marked reviewed 29 December 2026, shows 31 December 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">01.2</div><div class="cl-lab">FAST-DS</div></div><div class="cl-t">e-Filing portal home banner shows the Form 1 window closing 31 December; Notification 114/2026 of 21 August is on CBDT's list.</div></div>
+  <div class="cl"><div><div class="cl-n">01.3</div><div class="cl-lab">GSTR-9 and 9C</div></div><div class="cl-t">CGST Rule 80(1) and (3) and section 44(1) set 31 December. Read in CBIC's published copy of the Rules, which runs only to September 2021, so later amendments are not checked. CBIC's own notification list is not read.</div></div>
+  <div class="cl"><div><div class="cl-n">01.4</div><div class="cl-lab">AOC-4 family</div></div><div class="cl-t">MCA home page, What's New and Annual Filings banners. The MGT-7 and MGT-7A date is in item 02, read in a copy of the circular.</div></div>
+  <div class="cl"><div><div class="cl-n">01.5</div><div class="cl-lab">Form 141</div></div><div class="cl-t">Rule 219(5), Income-tax Rules, 2026: within thirty days from the end of the month of deduction, so 30 December. The portal calendar shows 31 December; file by 30 December.</div></div>
+  <div class="cl last"><div><div class="cl-n">01.6</div><div class="cl-lab red">Action</div></div><div class="cl-t">Ask every client with a pending item above to send papers today or tomorrow. Check the portals on 31 December for any late extension.</div></div>
+  <div class="secline">Item 02 · MCA waives additional fees: AOC-4 family to 31 December, MGT-7 and MGT-7A to 31 January 2027 <span class="mut">· MCA</span></div>
+  <div class="cl"><div><div class="cl-n">02.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">MCA General Circular No. 05/2026, File No. Policy-17/111/2022-CL-V-MCA, dated 24 October 2026. Subject: relaxation of additional fees and extension of time for filing financial statements and annual returns under the Companies Act, 2013.</div></div>
+  <div class="cl"><div><div class="cl-n">02.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Forms AOC-4, AOC-4 (CFS), AOC-4 (XBRL), AOC-4 NBFC (Ind AS), AOC-4 CFS NBFC (Ind AS), MGT-7, MGT-7A, for FY 2025-26 only. ADT-1 and DIR-12 keep their own limits.</div></div>
+  <div class="cl"><div><div class="cl-n">02.3</div><div class="cl-lab">Confidence</div></div><div class="cl-t">The AOC-4 date is on MCA's own home page banners. The text above, including MGT-7 and MGT-7A and the AGM clarification, was read in a copy of the circular and agrees with several published summaries. It was not checked against the copy on MCA's website.</div></div>
+  <div class="cl last"><div><div class="cl-n">02.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">File AOC-4 by 31 December and MGT-7 or MGT-7A by 31 January 2027. Do not treat the circular as relief for a late AGM.</div></div>
+  <div class="secline">Item 03 · CBIC stops GST arrests and sets a Rs 10,000 floor for show-cause notices, ahead of the law change <span class="mut">· GST</span></div>
+  <div class="cl"><div><div class="cl-n">03.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">CBIC Instruction No. 02/2026-GST, File No. CBIC-20001/3/2026-GST, dated 30 October 2026; Circulars 257/03 to 264/10/2026-GST dated 26 October 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">03.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Instruction: arrests (sec. 69 omission recommended), e-way bill interception (secs. 68, 129, 130), show-cause floor under secs. 73, 74 and 74A. Circular 264: rule 96(10), and the omitted rules 89(4A) and 89(4B).</div></div>
+  <div class="cl"><div><div class="cl-n">03.3</div><div class="cl-lab">Confidence</div></div><div class="cl-t">CBIC's own notification list is not read. The Instruction was read in one published copy and agrees with several summaries; circulars 258 and 264 were read in two independent copies that agree. Not checked against CBIC's website.</div></div>
+  <div class="cl last"><div><div class="cl-n">03.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Tell clients with a pending show-cause notice or a seizure that these are interim directions to Central officers, not a change in the Act. Clients with an export refund held up under rule 96(10) should ask for the matter to be closed under circular 264.</div></div>
+  <div class="secline">Item 04 · Parliament has passed the GST amendment Bills that remove arrest powers and raise the prosecution limit <span class="mut">· GST</span></div>
+  <div class="cl"><div><div class="cl-n">04.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Central Goods and Services Tax (Amendment) Bill, 2026 (Bill 163 of 2026), with Bills 164 and 165; passage dates from the bill track of PRS Legislative Research.</div></div>
+  <div class="cl"><div><div class="cl-n">04.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Registered persons and anyone facing a GST prosecution, notice or refund; the Bills amend the CGST, IGST and UTGST Acts.</div></div>
+  <div class="cl"><div><div class="cl-n">04.3</div><div class="cl-lab">Confidence</div></div><div class="cl-t">Read in the Bill as introduced (clauses 1, 33 and 36 and the present section 132), in PRS Legislative Research's copy; passage dates from PRS's bill track. Not checked against the Sansad copy, and any change made during passage is not read.</div></div>
+  <div class="cl last"><div><div class="cl-n">04.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Do not tell clients the new thresholds apply yet: they start on 1 April 2027 at the earliest, after assent. Watch for the President's assent.</div></div>
+  <div class="secline">Item 05 · Policy repo rate is now 6.00 per cent, up 50 basis points on 4 December <span class="mut">· RBI</span></div>
+  <div class="cl"><div><div class="cl-n">05.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">RBI Monetary Policy Statement 2026-27, Resolution of the Monetary Policy Committee, 2 to 4 December 2026 (64th meeting); RBI notification of 9 October 2026 on the minimum daily CRR maintenance.</div></div>
+  <div class="cl"><div><div class="cl-n">05.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Repo 6.00, SDF 5.75, MSF and Bank Rate 6.25 per cent. CRR maintenance 99 per cent of the requirement from 16 October 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">05.3</div><div class="cl-lab">Confidence</div></div><div class="cl-t">Both read on RBI's site. The October repo increase to 5.50 per cent is implied by the December resolution and was not read in the October release.</div></div>
+  <div class="cl last"><div><div class="cl-n">05.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Review clients' floating-rate borrowings and working-capital interest costs. Revise cash-flow projections that assumed the earlier rate.</div></div>
+  <div class="secline">Item 06 · E-invoicing extends to reverse-charge purchases from 1 January 2027 <span class="mut">· GST</span></div>
+  <div class="cl"><div><div class="cl-n">06.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Notification No. 04/2026-Central Tax dated 26 October 2026 (extends e-invoicing to the two categories); Notification No. 05/2026-Central Tax of the same date (rules and e-invoice schema); GSTN advisory 688 of 17 November 2026 (production rollout from 15 December, voluntary use 15 to 31 December) and advisory 678.</div></div>
+  <div class="cl"><div><div class="cl-n">06.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Documents of type RCMDOM and RCMIMP, for taxpayers with aggregate turnover of Rs 5 crore and above.</div></div>
+  <div class="cl"><div><div class="cl-n">06.3</div><div class="cl-lab">Not read</div></div><div class="cl-t">The notification PDF itself, on the CBIC tax-information site, is not read. The terms above are from the GSTN advisories.</div></div>
+  <div class="cl last"><div><div class="cl-n">06.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Tell every client at or above Rs 5 crore that reverse-charge self-invoices need an IRN from 1 January 2027. Test the ERP on the e-invoice portal before then.</div></div>
+  <div class="secline">Item 07 · E-way bill numbers change format from 1 January 2027 <span class="mut">· GST</span></div>
+  <div class="cl"><div><div class="cl-n">07.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">GSTN advisory no. 687, listed on the GST portal advisory page.</div></div>
+  <div class="cl"><div><div class="cl-n">07.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Applies to the e-way bill number generated on and after 1 January 2027. The advisory text on the portal describes the new format.</div></div>
+  <div class="cl"><div><div class="cl-n">07.3</div><div class="cl-lab">Not read</div></div><div class="cl-t">We did not find the CBIC instruction behind it; the CBIC notification list is not read.</div></div>
+  <div class="cl last"><div><div class="cl-n">07.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Ask clients who generate e-way bills through their own software to confirm the update with the vendor before 1 January 2027.</div></div>
+  <div class="secline">Item 08 · Registration is overhauled: new REG-01, simplified route and tighter bank-account rules <span class="mut">· GST</span></div>
+  <div class="cl"><div><div class="cl-n">08.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Notification No. 05/2026-Central Tax and Circular No. 257/03/2026-GST, both dated 26 October 2026; GSTN advisories 681, 682, 683, 685, 686, 693 and 694.</div></div>
+  <div class="cl"><div><div class="cl-n">08.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">New REG-01 fields; online CIN/LLPIN validation (advisory 681); simplified registration under rules 14A and 14B (682, 694); amendment under rules 19 and 21 (686); REG-16 cancellation (683); cancellation without regard to output tax (693); composition changes (685); TDS registration for scrap dealers (684).</div></div>
+  <div class="cl"><div><div class="cl-n">08.3</div><div class="cl-lab">Action</div></div><div class="cl-t">Re-check any pending application. Expect different document requests on new filings, especially for LLPs and companies.</div></div>
+  <div class="cl last"><div><div class="cl-n">08.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Use the new REG-01 for every new registration. Check each client's bank accounts and partners' DINs on the portal before an amendment.</div></div>
+  <div class="secline">Item 09 · GST Council, 8 October: recommendations, now carried by the amendment Bills <span class="mut">· GST</span></div>
+  <div class="cl"><div><div class="cl-n">09.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">PIB press release (Ministry of Finance), 'Recommendations of the 57th Meeting of the GST Council', posted 8 October 2026; GST Council website press release and FAQs on its 57th meeting; GSTN advisories 675 (9 October) and 676 (13 October).</div></div>
+  <div class="cl"><div><div class="cl-n">09.2</div><div class="cl-lab">Status</div></div><div class="cl-t">Arrest, prosecution and the Rs 10,000 notice floor: in the Bills (item 04). Other points: recommendations; no notification found on the pages read.</div></div>
+  <div class="cl"><div><div class="cl-n">09.3</div><div class="cl-lab">Confidence</div></div><div class="cl-t">Meeting date and the figures above were read in the PIB release text and agree with the Council website. The Council's FAQ PDF was not opened.</div></div>
+  <div class="cl last"><div><div class="cl-n">09.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">For arrest and prosecution, read item 04. Do not tell clients the penalty cap or the e-commerce relief has changed until a notification is published.</div></div>
+  <div class="secline">Item 10 · New export and import regulations: the services exporter's declaration, and the Rs 10 lakh relief <span class="mut">· FEMA</span></div>
+  <div class="cl"><div><div class="cl-n">10.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026, notification FEMA 23(R)/2026-RB; first amendment of 24 September 2026; second amendment FEMA 23(R)/(2)/2026-RB of 2 November 2026 (RBI notification Id 13750). Consolidated text Id 13277.</div></div>
+  <div class="cl"><div><div class="cl-n">10.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Regulation 3(2) (declaration of service exports), regulation 4(2) provisos and regulation 6 proviso (the Rs 10 lakh relief by declaration), regulation 18(1)(d).</div></div>
+  <div class="cl"><div><div class="cl-n">10.3</div><div class="cl-lab">Relief</div></div><div class="cl-t">The Rs 10 lakh relief sits in regulations 4(2) and 6, read with the 2 November amendment. Earlier circulating summaries that say there is none are out of date.</div></div>
+  <div class="cl last"><div><div class="cl-n">10.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">For service-export clients, check each inward remittance against the Rs 10 lakh line and the deemed-filing rule. Keep payment details with the Authorised Dealer on file.</div></div>
+  <div class="secline">Item 11 · Forward-cover charges: a Forex Exchange Rate Risk charge, with micro and small enterprises exempt <span class="mut">· FEMA</span></div>
+  <div class="cl"><div><div class="cl-n">11.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">A.P. (DIR Series) Circulars 25 and 26 (10 October 2026), 27 (12 October 2026) and 30 (3 December 2026).</div></div>
+  <div class="cl"><div><div class="cl-n">11.2</div><div class="cl-lab">Effect</div></div><div class="cl-t">Cost of hedging rises for non-MSE importers and exporters who use INR forward contracts.</div></div>
+  <div class="cl"><div><div class="cl-n">11.3</div><div class="cl-lab">Confidence</div></div><div class="cl-t">Read from the RBI circulars pages. Exact charge arithmetic is in the circular text; check it before quoting a rate to a client.</div></div>
+  <div class="cl last"><div><div class="cl-n">11.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Ask treasury-active clients whether they hedge through INR forwards, and whether their MSE status is current on Udyam.</div></div>
+  <div class="secline">Item 12 · Non-resident debt investment gets one Single Access Route; the 15% limit and VRR are withdrawn <span class="mut">· FEMA</span></div>
+  <div class="cl"><div><div class="cl-n">12.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">A.P. (DIR Series) Circular 31 of 4 December 2026; Notification FEMA 396(5)/2026-RB of 4 December 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">12.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Corporate-debt investments by FPIs, NRIs and OCIs. Bank-facing in form, but it changes what a foreign investor can buy in a client's bond or debenture issue.</div></div>
+  <div class="cl"><div><div class="cl-n">12.3</div><div class="cl-lab">Limit</div></div><div class="cl-t">Only the circular summary was read; the Directions text is the authority for any specific claim.</div></div>
+  <div class="cl last"><div><div class="cl-n">12.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Relevant to companies issuing debt and to NRI clients. Brief them before the next issue or investment.</div></div>
+  <div class="secline">Item 13 · Authorised Persons must publish customer-service disclosures on their websites by 15 January 2027 <span class="mut">· FEMA</span></div>
+  <div class="cl"><div><div class="cl-n">13.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">A.P. (DIR Series) Circular No. 32, RBI/2026-27/350, dated 29 December 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">13.2</div><div class="cl-lab">Date</div></div><div class="cl-t">15 January 2027 is the Authorised Persons' date, not the client's.</div></div>
+  <div class="cl"><div><div class="cl-n">13.3</div><div class="cl-lab">Confidence</div></div><div class="cl-t">Read on the RBI A.P. circulars page on 29 December 2026.</div></div>
+  <div class="cl last"><div><div class="cl-n">13.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">From 15 January, ask the bank for its published timelines when a remittance is held up.</div></div>
+  <div class="secline">Item 14 · A new SEBI settlement scheme is in force; fresh applications close on 4 February 2027 <span class="mut">· SEBI</span></div>
+  <div class="cl"><div><div class="cl-n">14.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">SEBI (Settlement of Administrative and Civil Proceedings) Regulations, 2026, Gazette of 7 October 2026; SEBI FAQ of November 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">14.2</div><div class="cl-lab">Window</div></div><div class="cl-t">90 days from 7 November 2026; the FAQ names 4 February 2027.</div></div>
+  <div class="cl"><div><div class="cl-n">14.3</div><div class="cl-lab">Limit</div></div><div class="cl-t">Read from SEBI's Gazette PDF and FAQ. Eligibility depends on the nature of the proceeding; read the Regulations before advising an application.</div></div>
+  <div class="cl last"><div><div class="cl-n">14.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">For clients with a SEBI show-cause or pending proceeding, review eligibility before 4 February 2027.</div></div>
+  <div class="secline">Item 15 · Peer review turns mandatory for larger attest firms from 31 December 2026; new Guidelines from 1 January 2027 <span class="mut">· ICAI</span></div>
+  <div class="cl"><div><div class="cl-n">15.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">ICAI announcement of 24 December 2026 on Phase IV (PDF); ICAI post of 28 December 2026 on the Peer Review Guidelines, 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">15.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Firms with three or more partners doing attest work, and PSB branch audits.</div></div>
+  <div class="cl"><div><div class="cl-n">15.3</div><div class="cl-lab">Not confirmed</div></div><div class="cl-t">A continuing professional education (CPE) date of 31 December appears only in commentary. We did not find it on an ICAI page, so it is left out.</div></div>
+  <div class="cl last"><div><div class="cl-n">15.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Partners of firms with three or more partners: confirm your certificate before accepting or signing an audit.</div></div>
+  <div class="secline">Item 16 · Non-resident treaty relief: Rule 75 and Forms 41/41A are revised <span class="mut">· DT</span></div>
+  <div class="cl"><div><div class="cl-n">16.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Notifications 161/2026 and 162/2026, as summarised on the Income Tax e-Filing 'News and e-Campaigns' page. That page dates 161/2026 as 4 December 2026; a later corrigendum (166/2026) cites it as 27 November 2026, so no date is given here.</div></div>
+  <div class="cl"><div><div class="cl-n">16.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Form 41 and 41A; verification of a non-resident's treaty claim by the deductor.</div></div>
+  <div class="cl"><div><div class="cl-n">16.3</div><div class="cl-lab">Not read</div></div><div class="cl-t">The notification PDFs. Text above rests on the official summary and the CBDT list titles.</div></div>
+  <div class="cl last"><div><div class="cl-n">16.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">For payments to non-residents, ask the payee for the revised form before applying a treaty rate.</div></div>
+  <div class="secline">Item 17 · New reporting forms: Form 166 for financial accounts and Form 167 for crypto-assets <span class="mut">· DT</span></div>
+  <div class="cl"><div><div class="cl-n">17.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">DGIT (Systems) Notification 4 of 2026 dated 24 December 2026; Notification 5 of 2026 (the e-Filing summary gives 14 December, the notification list entry is dated 26 December).</div></div>
+  <div class="cl"><div><div class="cl-n">17.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Form 166 (s.508); Form 167 (s.509, rule 243). SEBI's circular of 11 November 2026 moved FATCA and CRS reporting for the securities market onto the 2025 Act as well.</div></div>
+  <div class="cl"><div><div class="cl-n">17.3</div><div class="cl-lab">Not read</div></div><div class="cl-t">The PDFs. Notification 5's date differs between the two official listings.</div></div>
+  <div class="cl last"><div><div class="cl-n">17.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Affects banks, brokers, funds and crypto platforms. Advisers to such clients should confirm their reporting-entity registration.</div></div>
+  <div class="secline">Item 18 · Transfer pricing tolerance range: 1 per cent for wholesale trading, 3 per cent otherwise <span class="mut">· DT</span></div>
+  <div class="cl"><div><div class="cl-n">18.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Notification 153/2026 dated 25 November 2026, under the Income-tax (Removal of Difficulties) Order, 2026, retrospective to the tax year ending 31 March 2026, as summarised on the e-Filing news page.</div></div>
+  <div class="cl"><div><div class="cl-n">18.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Transfer pricing, AY 2026-27 returns.</div></div>
+  <div class="cl"><div><div class="cl-n">18.3</div><div class="cl-lab">Note</div></div><div class="cl-t">The Form 3CEB date passed on 31 October and is not repeated here.</div></div>
+  <div class="cl last"><div><div class="cl-n">18.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Apply the range when reviewing AY 2026-27 transfer pricing positions.</div></div>
+  <div class="secline">Item 19 · Valuers and practitioners: the migration filing moves to 31 March 2027 <span class="mut">· DT</span></div>
+  <div class="cl"><div><div class="cl-n">19.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Notification No. 120/2026, G.S.R. 822(E), dated 17 September 2026; rules 246(4), 246(5) and 256(4) of the Income-tax Rules, 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">19.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Registered valuers and income-tax practitioners (the 1961 Act regime), by 31 March 2027.</div></div>
+  <div class="cl"><div><div class="cl-n">19.3</div><div class="cl-lab">Recheck</div></div><div class="cl-t">Status confirmed on the CBDT notification list on 29 December 2026: no later amendment of this date was found.</div></div>
+  <div class="cl last"><div><div class="cl-n">19.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Update the prescribed form for any registered valuer or practitioner in the firm before 31 March 2027.</div></div>
+  <div class="secline">Item 20 · Form 98: the next statement is due 30 April 2027 for declarations received to 31 March <span class="mut">· DT</span></div>
+  <div class="cl"><div><div class="cl-n">20.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">DGIT (Systems) Notification No. 3 of 2026 dated 15 September 2026, under rule 332; rule 160 of the Income-tax Rules, 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">20.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Persons in rule 160(2)(a) or (b) who receive a Form 97 declaration.</div></div>
+  <div class="cl"><div><div class="cl-n">20.3</div><div class="cl-lab">Recheck</div></div><div class="cl-t">The first reporting window has passed; only the 30 April 2027 window remains.</div></div>
+  <div class="cl last"><div><div class="cl-n">20.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Banks, post offices, registrars and similar reporting persons: diarise 30 April 2027.</div></div>
+  <div class="secline">Item 21 · EPFO mandatory coverage ceiling rises from Rs 15,000 to Rs 25,000 a month <span class="mut">· Labour</span></div>
+  <div class="cl"><div><div class="cl-n">21.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">PIB release ID 2310973 and further PIB releases 2313790 and 2313829; notification reported as S.O. 5109(E) of 17 September 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">21.2</div><div class="cl-lab">Open</div></div><div class="cl-t">Contribution wage base and EPS cap: not confirmed from official text.</div></div>
+  <div class="cl"><div><div class="cl-n">21.3</div><div class="cl-lab">Action</div></div><div class="cl-t">Re-check employees between Rs 15,000 and Rs 25,000 against coverage.</div></div>
+  <div class="cl last"><div><div class="cl-n">21.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Check each employer client's payroll for employees between Rs 15,000 and Rs 25,000, and watch for EPFO's own circular.</div></div>
+</div>
+<div class="view" id="v-actions">
+  <div class="cd-hd"><span>Due</span><span>Action</span><span>Runway</span><span>T-minus</span></div>
+  <div class="cd">
+    <div><div class="cd-date">30 Dec</div><div class="cl-lab">Direct Tax</div></div>
+    <div class="cd-what">Form 141 for November deductions: rent, property, professional fees, VDA (replaces 26QB to 26QE; rule 219(5))</div>
+    <div class="cd-bar"><i class="hot" style="width:96%"></i></div>
+    <div class="cd-t hot">T-1</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">31 Dec</div><div class="cl-lab">Multiple</div></div>
+    <div class="cd-what">Belated return AY 2026-27; FAST-DS Form 1; GSTR-9 and 9C; AOC-4 fee waiver; peer review Phase IV</div>
+    <div class="cd-bar"><i class="hot" style="width:96%"></i></div>
+    <div class="cd-t hot">T-2</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">1 Jan</div><div class="cl-lab">GST</div></div>
+    <div class="cd-what">RCM e-invoicing (RCMDOM, RCMIMP) starts for taxpayers at Rs 5 crore and above</div>
+    <div class="cd-bar"><i class="hot" style="width:96%"></i></div>
+    <div class="cd-t hot">T-3</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">1 Jan</div><div class="cl-lab">GST</div></div>
+    <div class="cd-what">E-way bill number format changes (advisory 687)</div>
+    <div class="cd-bar"><i class="hot" style="width:96%"></i></div>
+    <div class="cd-t hot">T-3</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">1 Jan</div><div class="cl-lab">ICAI</div></div>
+    <div class="cd-what">Peer Review Guidelines, 2026 apply; Phase IV mandatory from 31 December</div>
+    <div class="cd-bar"><i class="hot" style="width:96%"></i></div>
+    <div class="cd-t hot">T-3</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">15 Jan</div><div class="cl-lab">RBI</div></div>
+    <div class="cd-what">Authorised Persons publish FEMA customer-service disclosures (Circular 32)</div>
+    <div class="cd-bar"><i class="" style="width:88%"></i></div>
+    <div class="cd-t">T-17</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">31 Jan</div><div class="cl-lab">MCA</div></div>
+    <div class="cd-what">MGT-7 and MGT-7A for FY 2025-26 without additional fees (GC 05/2026)</div>
+    <div class="cd-bar"><i class="" style="width:76%"></i></div>
+    <div class="cd-t">T-33</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">4 Feb</div><div class="cl-lab">SEBI</div></div>
+    <div class="cd-what">Last day for a fresh settlement application under the 2026 Regulations</div>
+    <div class="cd-bar"><i class="" style="width:74%"></i></div>
+    <div class="cd-t">T-37</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">31 Mar</div><div class="cl-lab">Direct Tax</div></div>
+    <div class="cd-what">Valuer and practitioner migration filing (Notification 120/2026)</div>
+    <div class="cd-bar"><i class="" style="width:35%"></i></div>
+    <div class="cd-t">T-92</div>
+  </div>
+  <div class="cd" style="border-bottom:none">
+    <div><div class="cd-date">30 Apr</div><div class="cl-lab">Direct Tax</div></div>
+    <div class="cd-what">Form 98 for declarations received up to 31 March 2027</div>
+    <div class="cd-bar"><i class="" style="width:14%"></i></div>
+    <div class="cd-t">T-122</div>
+  </div>
+  <div class="cd-note"><b>As at</b>T-minus counts are as at 29 December 2026, the date of this issue. Dates already passed are not listed.</div>
+</div>
+
+<div class="foot">
+  <span><b>S. Triyambaka Patro, CA</b> · YouWe Quest LLP</span>
+  <span>Year-end issue · 13 Sep - 29 Dec 2026</span>
+</div>
+
+</div>
+
+<script>
+(function(){
+  var html=document.documentElement;
+  var btn=document.getElementById('theme-toggle');
+  var sun=document.getElementById('icon-sun');
+  var moon=document.getElementById('icon-moon');
+  function apply(t){
+    html.setAttribute('data-theme',t);
+    sun.style.display=t==='dark'?'':'none';
+    moon.style.display=t==='light'?'':'none';
+  }
+  apply(localStorage.getItem('theme')||'dark');
+  btn.addEventListener('click',function(){
+    var next=html.getAttribute('data-theme')==='dark'?'light':'dark';
+    localStorage.setItem('theme',next);
+    apply(next);
+  });
+
+  document.querySelectorAll('.tab').forEach(function(t){
+    t.addEventListener('click',function(){
+      document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+      document.querySelectorAll('.view').forEach(function(v){v.classList.remove('on')});
+      t.classList.add('on');
+      document.getElementById('v-'+t.dataset.v).classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
