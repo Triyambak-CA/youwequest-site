@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Regulatory Brief W37 - YouWe Quest LLP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@200;400;500;600;800&display=swap" rel="stylesheet">
+<script>(function(){var t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);})()</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --bg:#FBFAF7; --ink:#141412; --txt:#45443E; --mut:#8A867C; --faint:#C9C5B8;
+  --line:#E4E1D8; --line2:#EDEBE3; --red:#D6301C; --gold:#B8963E;
+  --hover:rgba(0,0,0,0.025);
+}
+[data-theme="dark"]{
+  --bg:#111110; --ink:#ECEAE4; --txt:#B9B6AC; --mut:#8F8C82; --faint:#3F3D37;
+  --line:#2E2C28; --line2:#26241F; --red:#FF5A40;
+  --hover:rgba(255,255,255,0.03);
+}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:'Archivo',Helvetica,Arial,sans-serif;
+  font-size:14px; line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  transition:background .25s,color .25s;
+}
+
+/* ── sticky nav ── */
+.nav{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid var(--line);transition:background .25s}
+.nav-in{max-width:880px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:16px}
+.nav-brand{font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav-brand::before{content:'';display:inline-block;width:8px;height:8px;background:var(--gold);margin-right:9px;vertical-align:baseline}
+.nav-back{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--mut);text-decoration:none;transition:color .15s}
+.nav-back:hover{color:var(--ink)}
+.nav-meta{margin-left:auto;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+.theme-toggle{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:7px;border:1px solid var(--line);background:transparent;cursor:pointer;color:var(--mut);transition:all .2s;flex-shrink:0;padding:0}
+.theme-toggle:hover{border-color:var(--red);color:var(--red)}
+.theme-toggle svg{width:14px;height:14px}
+@media(max-width:560px){.nav-meta{display:none}}
+
+/* ── page ── */
+.page{max-width:880px;margin:0 auto;padding:44px 24px 90px}
+
+/* masthead */
+.mast-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.mast-id{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mut)}
+.mast-id b{color:var(--ink);font-weight:600}
+.h1{font-weight:200;font-size:clamp(38px,6vw,54px);letter-spacing:-0.03em;line-height:0.98;margin-top:26px}
+.h1 b{font-weight:800}
+.meta{display:flex;gap:36px;flex-wrap:wrap;margin-top:22px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.m{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--mut)}
+.m b{display:block;font-size:20px;font-weight:600;letter-spacing:-0.01em;color:var(--ink);text-transform:none;margin-top:3px}
+.m b.red{color:var(--red)}
+
+/* tabs */
+.tabs{display:flex;gap:26px;margin-top:18px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:10.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600}
+.tab{cursor:pointer;color:var(--mut);padding-bottom:4px;background:none;border:none;font:inherit;letter-spacing:inherit;text-transform:inherit;transition:color .15s}
+.tab:hover{color:var(--ink)}
+.tab.on{color:var(--ink);border-bottom:2px solid var(--red)}
+
+/* views */
+.view{display:none;padding-top:8px}
+.view.on{display:block;animation:fadeUp .3s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── summary: numbered index ── */
+.item{display:grid;grid-template-columns:88px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.num{font-weight:200;font-size:44px;letter-spacing:-0.03em;line-height:1;color:var(--faint)}
+.num.lead{color:var(--ink)}
+.kick{font-size:9.5px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--mut);margin-bottom:7px}
+.kick span{color:var(--red)}
+.it{font-size:17.5px;font-weight:600;letter-spacing:-0.015em;line-height:1.3;margin-bottom:7px}
+.ib{font-size:13px;line-height:1.62;color:var(--txt);max-width:600px}
+.ib b{font-weight:600;color:var(--ink)}
+.src{display:inline-block;font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--mut);text-decoration:none;border-bottom:1px solid var(--line);margin-top:9px;padding-bottom:1px;transition:color .15s,border-color .15s}
+.src:hover{color:var(--red);border-color:var(--red)}
+@media(max-width:600px){.item{grid-template-columns:56px 1fr;gap:14px}.num{font-size:30px}}
+
+/* ── clauses ── */
+.secline{font-size:10px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;margin:30px 0 4px;display:flex;gap:12px;align-items:center;color:var(--ink)}
+.secline::after{content:'';flex:1;height:1px;background:var(--ink)}
+.secline .mut{color:var(--mut)}
+.secline .red{color:var(--red)}
+.cl{display:grid;grid-template-columns:88px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line2)}
+.cl.last{border-bottom:none}
+.cl-n{font-size:11.5px;font-weight:600;color:var(--mut)}
+.cl-lab{font-size:8.5px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--mut);margin-top:3px}
+.cl-lab.red{color:var(--red)}
+.cl-t{font-size:13px;line-height:1.62;color:var(--txt);max-width:620px}
+.cl-t b{font-weight:600;color:var(--ink)}
+.cl-t .red{color:var(--red);font-weight:600}
+.cl-li{position:relative;padding-left:14px;margin-bottom:6px}
+.cl-li:last-child{margin-bottom:0}
+.cl-li::before{content:'-';position:absolute;left:0;color:var(--mut)}
+@media(max-width:600px){.cl{grid-template-columns:70px 1fr;gap:12px}}
+
+/* ── action register: countdown board ── */
+.cd-hd{display:grid;grid-template-columns:96px 1fr 150px 52px;gap:16px;border-bottom:2px solid var(--ink);padding:18px 0 9px}
+.cd-hd span{font-size:9px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--mut)}
+.cd-hd span:last-child{text-align:right}
+.cd{display:grid;grid-template-columns:96px 1fr 150px 52px;gap:16px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
+.cd:hover{background:var(--hover)}
+.cd-date{font-size:15px;font-weight:600;letter-spacing:-0.01em}
+.cd-what{font-size:12.5px;line-height:1.5;color:var(--txt)}
+.cd-bar{height:4px;background:var(--line2);position:relative}
+.cd-bar i{position:absolute;inset:0 auto 0 0;background:var(--mut)}
+.cd-bar i.hot{background:var(--red)}
+.cd-t{font-size:11.5px;font-weight:600;color:var(--mut);text-align:right}
+.cd-t.hot{color:var(--red)}
+.cd-note{margin-top:22px;font-size:12px;color:var(--mut);line-height:1.6;max-width:640px}
+.cd-note b{font-size:9px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;display:block;margin-bottom:4px;color:var(--mut)}
+@media(max-width:640px){
+  .cd-hd{grid-template-columns:82px 1fr 52px}
+  .cd-hd span:nth-child(3){display:none}
+  .cd{grid-template-columns:82px 1fr 52px}
+  .cd-bar{display:none}
+}
+
+/* footer */
+.foot{margin-top:56px;padding-top:16px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--mut)}
+.foot b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="nav-brand" href="../../index.html">YouWe Quest LLP</a>
+    <a class="nav-back" href="../../updates/index.html">← All updates</a>
+    <div class="nav-meta">W37 · 07 - 12 Sep 2026</div>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+      <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<div class="page">
+
+<div class="mast-top">
+  <div class="mast-id"><b>YouWe Quest LLP</b> · Chartered Accountants</div>
+  <div class="mast-id">Ref <b>YWQ/2026/W37</b> · 12 September 2026 · Dear Reader,</div>
+</div>
+<h1 class="h1">Weekly<br><b>Regulatory Brief</b></h1>
+<div class="meta">
+  <div class="m">Window<b>07 - 12 September 2026</b></div>
+  <div class="m">Items<b>12</b></div>
+  <div class="m">Material<b>3</b></div>
+  <div class="m">Deadlines<b class="red">8</b></div>
+  <div class="m">Quiet<b>MCA</b></div>
+</div>
+
+<div class="tabs">
+  <button class="tab on" data-v="brief">Brief</button>
+  <button class="tab" data-v="clauses">Technical Reference</button>
+  <button class="tab" data-v="actions">Action Register</button>
+</div>
+
+<!-- ══════════ PART 1 · BRIEF ══════════ -->
+<div class="view on" id="v-brief">
+
+  <div class="item">
+    <div class="num lead">01</div>
+    <div>
+      <div class="kick">Banking law · Commencement notification, 10 Sep 2026 · <span>Material</span></div>
+      <div class="it">Bankers' Books Evidence Act, 2026 comes into force on 1 October 2026</div>
+      <div class="ib">The <b>Bankers' Books Evidence Act, 2026</b>, which received Presidential assent on 13 August 2026 and replaces the 1891 Act of the same name, will commence on <b>1 October 2026</b>. The new Act is technology-neutral: a banker's book now includes records kept in physical, electronic, digital, virtual and cloud-based form, and certification may be by manual, digital or electronic signature. Courts must record a <b>special cause in writing</b> before summoning a bank official where the bank is not a party, and the Central Government may extend the framework to specified financial-sector entities.</div>
+      <a class="src" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309122" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num lead">02</div>
+    <div>
+      <div class="kick">Direct Tax · DGIT(S) Notification No. 1 of 2026, 10 Sep 2026 · <span>Material</span></div>
+      <div class="it">SFT-2517 notified: depositories to report capital gains on listed securities</div>
+      <div class="ib">The Directorate of Income Tax (Systems) has notified the format, procedure and guidelines for <b>SFT-2517</b> under <b>s.508(1) of the Income-tax Act, 2025</b> read with <b>rule 237(6) of the Income-tax Rules, 2026</b>. The statement carries <b>capital gains on transfer of listed securities</b> so the figures can pre-fill the return. Every depository under s.2(1)(e) of the Depositories Act, 1996 must file it, <b>half-yearly</b>: the half ending 30 September is due by <span class="red">31 October</span> and the half ending 31 March by 30 April. Depositories must also give the same data to the account holder for reconciliation against <b>Form 168</b>.</div>
+      <a class="src" href="https://www.incometaxindia.gov.in/documents/d/guest/notification_1_sft-pdf" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num lead">03</div>
+    <div>
+      <div class="kick">Direct Tax · DGIT(S) Notification No. 2 of 2026, 10 Sep 2026 · <span>Material</span></div>
+      <div class="it">SFT-2518 notified: RTAs to report capital gains on mutual fund units</div>
+      <div class="ib">The companion notification covers <b>SFT-2518</b>, capturing <b>capital gains on transfer of units of mutual funds</b>, to be filed by the <b>Registrar and Share Transfer Agent</b> registered with SEBI. Same statutory basis and the same half-yearly calendar as SFT-2517, so the first statement under the 2025 Act is due by <span class="red">31 October 2026</span>. The RTA must also pass the information to the investor for Form 168 reconciliation. Expect mutual fund gains to arrive pre-filled; switches and SWP redemptions are where reported cost most often goes wrong.</div>
+      <a class="src" href="https://www.incometaxindia.gov.in/documents/d/guest/notification_2_sft-pdf" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num">04</div>
+    <div>
+      <div class="kick">GST · GSTN advisory, 7 Sep 2026</div>
+      <div class="it">Appeals now allowed against demand orders showing NIL or zero demand</div>
+      <div class="ib">GSTN has removed the portal validation that blocked an appeal where the demand order showed <b>NIL or Zero</b>. Where liability is disputed but the taxpayer had already paid before the order issued, an appeal in <b>Form GST APL-01</b> can now be filed against that order. This closes a gap first flagged on the portal in April 2026 and is worth revisiting for any appeal abandoned on this ground, subject to limitation.</div>
+      <a class="src" href="https://www.gst.gov.in/newsandupdates/read/671" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num">05</div>
+    <div>
+      <div class="kick">RBI · Draft directions, 11 Sep 2026 · <span>Comments close 2 Oct</span></div>
+      <div class="it">Draft KYC amendment on debit freezes in money-mule accounts, out for comment</div>
+      <div class="ib">Acting on a <b>Supreme Court order dated 4 August 2026</b>, the RBI has issued draft <b>Reserve Bank of India (Know Your Customer) Amendment Directions, 2026</b> for public comment. They amend the "Operations of Bank Accounts and Money Mules" instructions in the KYC Directions, 2025 and prescribe the SOP a bank must follow before placing a <b>temporary debit hold</b> on an account or amount linked to money-mule activity or cyber-enabled fraud. The consolidated draft covers all commercial banks (including SFBs, payments banks, RRBs and local area banks) and urban cooperative banks; final directions will issue separately for each class. Comments are due by <span class="red">2 October 2026</span> via Connect 2 Regulate or e-mail.</div>
+      <a class="src" href="https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63587" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num">06</div>
+    <div>
+      <div class="kick">PMLA · FIU-IND, 9 Sep 2026</div>
+      <div class="it">Fifteen offshore crypto platforms served notices, apps and URLs to be taken down</div>
+      <div class="ib">FIU-IND has issued non-compliance notices under <b>s.13 of the PMLA, 2002</b> to fifteen offshore Virtual Digital Asset Service Providers: Weex, Blofin, Rezorex, Bitunix, DigiFinex, Toobit, XT.com, Latoken, WOO X, Pionex, ChangeNow, SimpleSwap, Fixedfloat, WhiteBIT and Guardarian. As nodal officer under s.79(3)(b) of the IT Act, 2000 read with rule 3(1)(d) of the IT (Intermediary Guidelines) Amendment Rules, 2025, the Director has also ordered their applications and URLs taken down. VDA service providers, onshore or offshore, have had to register with FIU-IND as reporting entities since March 2023.</div>
+      <a class="src" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308131" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num">07</div>
+    <div>
+      <div class="kick">FEMA · A.P. (DIR Series) Circular No. 21, 8 Sep 2026</div>
+      <div class="it">Seven spent FEMA circulars withdrawn in the rationalisation review</div>
+      <div class="ib">As part of the RBI's review of every FEMA circular issued since 1 June 2000, <b>seven A.P. (DIR Series) circulars</b> that had ceased to be operative through later amendment, redundancy, overlap or supersession are withdrawn. Five concern <b>ECB policy</b>, one the MTSS sub-agent list and one investment in tax-free secured redeemable non-convertible bonds. Nothing is revived and no new obligation arises; the value is housekeeping, so any standing FEMA or ECB opinion citing them should be re-pointed.</div>
+      <a class="src" href="https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13696&amp;Mode=0" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num">08</div>
+    <div>
+      <div class="kick">RBI &middot; PSL Third Amendment Directions, 11 Sep 2026</div>
+      <div class="it">FCNR(B) and NRE deposit concession pulled back by a month</div>
+      <div class="ib">The <b>RBI (Priority Sector Lending - Targets and Classification) Third Amendment Directions, 2026</b> [RBI/2026-27/256] change one date. The Second Amendment of 7 August 2026 had let banks exclude advances made against fresh <b>FCNR(B)</b> deposits of three to five years, and <b>NRE term deposits</b> of three years or more, from Adjusted Net Bank Credit where those deposits were mobilised up to <b>30 September 2026</b>. That end date is now brought back to <span class="red">31 August 2026</span>, so the concession has already closed.</div>
+      <a class="src" href="https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13698&amp;Mode=0" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num">09</div>
+    <div>
+      <div class="kick">ICAI &middot; International Taxation Committee &middot; Publication</div>
+      <div class="it">New handbook maps the old residence provisions onto the 2025 Act</div>
+      <div class="ib">The International Taxation Committee has issued the <b>Handbook on Residential Status for NRIs - Tax and FEMA Aspects</b>, a July 2026 edition running to 165 pages, now on the ICAI Publication Portal. The useful part is Chapter 2, which works through <b>s.6(1) to s.6(8), s.6(13) and s.6(14) of the Income-tax Act, 2025</b> as questions and answers and gives an <b>old-to-new mapping table</b> for every limb, so the 182-day and 60-day / 365-day tests, the employment-departure and visiting-PIO carve-outs, the <b>Rs 15 lakh</b> threshold, the foreign-bound-ship day count, deemed residency and the not-ordinarily-resident conditions can each be traced from the 1961 provision to its 2025 successor. Chapter 10 sets out the four combinations that arise when income-tax residence and FEMA residence diverge. A companion <b>Handbook on Safe Harbour Rules</b> (82 pages) sits alongside it.</div>
+      <a class="src" href="https://publication.icai.org/publication/962" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+  <div class="item">
+    <div class="num">10</div>
+    <div>
+      <div class="kick">Direct Tax · Notification 118/2026 and s.258(1) Order, 9 Sep 2026 · Record only</div>
+      <div class="it">Taxpayer data to be shared with Andhra Pradesh for welfare targeting</div>
+      <div class="ib"><b>Notification No. 118/2026</b> [S.O. 5003(E)] specifies the Secretary, ITE and C, Government of Andhra Pradesh under <b>s.258(1)(b) of the Income-tax Act, 2025</b>, and a companion <b>Order under s.258(1)</b> of the same date directs the DGIT (Systems) to furnish the information. The state supplies Aadhaar or PAN and a tax year; the Department answers <b>Yes, No or Not Available</b> against an agreed income threshold rather than disclosing income figures, and reports non-availability where Aadhaar is not linked to PAN. Exchange terms and data deletion are to be fixed by a memorandum of understanding.</div>
+      <a class="src" href="https://www.incometaxindia.gov.in/documents/d/guest/notification-no-118-2026-2-pdf" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num">11</div>
+    <div>
+      <div class="kick">Direct Tax · TRACES portal note</div>
+      <div class="it">Lower and nil deduction certificates for TY 2026-27 mapped to the new Act</div>
+      <div class="ib">TRACES is issuing <b>LDC and NDC for Tax Year 2026-27 under the Income-tax Act, 2025</b>, on Form 13 applications filed up to 31 March 2026. Where an old section maps to several new ones (the portal cites <b>194A</b> and <b>194J(b)</b>), the certificate has been mapped to every relevant new-Act section. Check the section on each client's certificate against the actual nature of payment before applying the lower rate, rather than assuming a clean one-to-one carry-over.</div>
+      <a class="src" href="https://traces.tdscpc.gov.in/" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num">12</div>
+    <div>
+      <div class="kick">Direct Tax · TRACES portal note</div>
+      <div class="it">Form 141 corrections live, except Schedule D (Kind)</div>
+      <div class="ib">Correction requests for <b>Schedule A, B, C and D (Cash) of Form No. 141</b> are available on TRACES. The correction facility for <b>Schedule D (Kind)</b> is not yet live and is stated to be coming shortly. A deductor with an error in Schedule D (Kind) should hold the correction rather than attempt a workaround through another schedule.</div>
+      <a class="src" href="https://traces.tdscpc.gov.in/" target="_blank">Source &#8599;</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="num">13</div>
+    <div>
+      <div class="kick">MCA &middot; Quiet window</div>
+      <div class="it">Nothing new from MCA; CBIC issued nothing this week</div>
+      <div class="ib">No MCA circular, notification or public notice issued in the 7 - 12 September window; the latest remains <b>General Circular No. 4/2026</b> of 31 August 2026 extending CCFS-2026 to 15 September. CBIC issued no GST notification, circular, instruction or order in the window, so the only GST movement was the portal advisory at item 04. <b>Also noted, no action:</b> RBI's Local Area Banks CRR and SLR Second Amendment Directions (11 September) and two updates to the UNSC sanctions lists under s.51A of the UAPA, 1967 (7 September). SEBI's 9 and 10 September circulars on commodity-derivatives position limits, and its consultation papers on MII governance and the consolidated account statement, are capital-markets items with no audit or practice angle. <b>On watch:</b> the CCFS-2026 window shuts on <span class="red">15 September</span>. The <b>57th GST Council meeting</b>, listed for 12 September, is widely reported to have been put back to <b>7 October 2026</b>, with the officers' meeting on 5 and 6 October; the GST Council Secretariat has not published that memorandum on its website, so treat the new date as indicative until it appears officially.</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════ PART 2 · CLAUSES ══════════ -->
+<div class="view" id="v-clauses">
+
+  <div class="secline">Item 01 &middot; Bankers' Books Evidence Act, 2026 <span class="mut">&middot; Banking law &middot; new law</span> <span class="red">&middot; Material</span></div>
+  <div class="cl"><div><div class="cl-n">01.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Bankers' Books Evidence Act, 2026, assented to on <b>13 August 2026</b>; commencement notification dated <b>10 September 2026</b> appointing 1 October 2026 as the date of coming into force, announced by PIB on 11 September 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">01.2</div><div class="cl-lab">Scope</div></div><div class="cl-t">Replaces the <b>Bankers' Books Evidence Act, 1891</b> in full. A banker's book is redefined technology-neutrally to include records kept in physical, electronic, digital, virtual and cloud-based form.</div></div>
+  <div class="cl"><div><div class="cl-n">01.3</div><div class="cl-lab">What changed</div></div><div class="cl-t"><div class="cl-li"><b>Certification</b> - simplified and standardised, and may be by manual, digital or electronic signature</div><div class="cl-li"><b>Summoning officials</b> - where the bank is not a party, the Court must record a <b>special cause in writing</b> before summoning a bank officer</div><div class="cl-li"><b>Extension power</b> - the Central Government may extend the Act to specified financial-sector entities or classes of entities</div></div></div>
+  <div class="cl"><div><div class="cl-n">01.4</div><div class="cl-lab">Why it matters</div></div><div class="cl-t">A bank statement is only evidence if it is certified in the form the statute requires. From 1 October the required form changes, and so does the class of record that qualifies. This reaches recovery suits, s.138 cheque cases, insolvency filings and tax litigation alike.</div></div>
+  <div class="cl last"><div><div class="cl-n">01.5</div><div class="cl-lab red">Action</div></div><div class="cl-t">Move to the new certificate format for any bank record going into evidence on or after <span class="red">1 October 2026</span>, and re-check certificates already obtained for matters still pending. Auditors relying on bank-maintained records should note the wider definition.</div></div>
+  <div class="secline">Item 02 &middot; SFT-2517, depository transactions <span class="mut">&middot; Direct Tax &middot; new law</span> <span class="red">&middot; Material</span></div>
+  <div class="cl"><div><div class="cl-n">02.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Directorate of Income Tax (Systems) <b>Notification No. 1 of 2026</b> dated 10 September 2026, F.No. DGIT(S)/ADG(S)-2/Reporting Portal/2026.</div></div>
+  <div class="cl"><div><div class="cl-n">02.2</div><div class="cl-lab">Basis</div></div><div class="cl-t"><b>s.508(1) of the Income-tax Act, 2025</b> read with <b>rule 237(6) of the Income-tax Rules, 2026</b>. Rule 237(6) requires an SFT carrying capital gains on transfer of <b>listed securities</b>, for the purpose of pre-filling the return of income.</div></div>
+  <div class="cl"><div><div class="cl-n">02.3</div><div class="cl-lab">Who files</div></div><div class="cl-t">Every <b>depository</b> as defined in s.2(1)(e) of the Depositories Act, 1996. Data files are submitted over the SFTP server on credentials communicated separately, with a separate control statement signed and verified by the <b>Designated Director</b>.</div></div>
+  <div class="cl"><div><div class="cl-n">02.4</div><div class="cl-lab">Frequency</div></div><div class="cl-t">Half-yearly.<div class="cl-li">Half ending <b>30 September</b> - due on or before <span class="red">31 October</span></div><div class="cl-li">Half ending <b>31 March</b> - due on or before <b>30 April</b></div>The first statement under the 2025 Act therefore falls due <span class="red">31 October 2026</span>.</div></div>
+  <div class="cl"><div><div class="cl-n">02.5</div><div class="cl-lab">Taxpayer copy</div></div><div class="cl-t">The reporting entity must also provide the information reported to the Department to the <b>account holder</b>, so the taxpayer can reconcile it against the Annual Information Statement in <b>Form 168</b>. Inaccuracies are corrected by filing a correction or deletion statement.</div></div>
+  <div class="cl last"><div><div class="cl-n">02.6</div><div class="cl-lab red">Action</div></div><div class="cl-t">Tell depository and broking clients the first SFT-2517 is due <span class="red">31 October 2026</span> and that the Designated Director control statement is a separate filing. For every other client, expect listed-securities capital gains to arrive pre-filled in Form 168 and reconcile before filing.</div></div>
+  <div class="secline">Item 03 &middot; SFT-2518, mutual fund transactions <span class="mut">&middot; Direct Tax &middot; new law</span> <span class="red">&middot; Material</span></div>
+  <div class="cl"><div><div class="cl-n">03.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Directorate of Income Tax (Systems) <b>Notification No. 2 of 2026</b> dated 10 September 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">03.2</div><div class="cl-lab">Basis</div></div><div class="cl-t"><b>s.508(1) of the Income-tax Act, 2025</b> read with <b>rule 237(6) of the Income-tax Rules, 2026</b>, covering capital gains on transfer of <b>units of mutual funds</b>.</div></div>
+  <div class="cl"><div><div class="cl-n">03.3</div><div class="cl-lab">Who files</div></div><div class="cl-t">The <b>Registrar and Share Transfer Agent</b> registered with SEBI. Same SFTP submission route and the same Designated Director control statement as SFT-2517.</div></div>
+  <div class="cl"><div><div class="cl-n">03.4</div><div class="cl-lab">Frequency</div></div><div class="cl-t">Half-yearly, on the identical calendar: <span class="red">31 October</span> for the half ending 30 September and 30 April for the half ending 31 March.</div></div>
+  <div class="cl last"><div><div class="cl-n">03.5</div><div class="cl-lab red">Action</div></div><div class="cl-t">Mutual fund capital gains will be pre-filled in Form 168 from this cycle. Reconcile the AIS figure against the client's own capital-gains statement before filing, with particular care on <b>switches</b> and <b>SWP redemptions</b>, where reported cost of acquisition is most often wrong.</div></div>
+  <div class="secline">Item 04 &middot; Appeals against NIL demand orders <span class="mut">&middot; GST &middot; portal change</span></div>
+  <div class="cl"><div><div class="cl-n">04.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">GSTN advisory dated <b>7 September 2026</b>, "Enabling Filing of Appeals in Cases Involving NIL or Zero Demand Amount".</div></div>
+  <div class="cl"><div><div class="cl-n">04.2</div><div class="cl-lab">What changed</div></div><div class="cl-t">The portal validation that prevented an appeal against a demand order reflecting a <b>NIL or Zero</b> demand has been removed. An appeal in <b>Form GST APL-01</b> can now be filed against such an order.</div></div>
+  <div class="cl"><div><div class="cl-n">04.3</div><div class="cl-lab">Which applies</div></div><div class="cl-t">The situation addressed is one where liability is genuinely disputed but the taxpayer had <b>already paid before the demand order issued</b>, so the order records no outstanding demand. GSTN first acknowledged the difficulty in an advisory of 3 April 2026; this advisory records the fix.</div></div>
+  <div class="cl last"><div><div class="cl-n">04.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Revisit any appeal that was abandoned or never filed because the portal refused it. Check the limitation period under s.107 first, since the block was technical and does not by itself extend time. Raise a helpdesk ticket if the portal still refuses.</div></div>
+  <div class="secline">Item 05 &middot; Draft KYC Amendment Directions, 2026 <span class="mut">&middot; RBI &middot; draft for comment</span> <span class="red">&middot; Comments close 2 Oct</span></div>
+  <div class="cl"><div><div class="cl-n">05.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">RBI press release dated <b>11 September 2026</b> issuing the draft <b>Reserve Bank of India (Know Your Customer) Amendment Directions, 2026</b> for public comment.</div></div>
+  <div class="cl"><div><div class="cl-n">05.2</div><div class="cl-lab">Origin</div></div><div class="cl-t">Directed by the <b>Supreme Court order dated 4 August 2026</b>, which required the RBI to adopt and circulate a Standard Operating Procedure prescribing what banks must do when placing a temporary debit hold on amounts or accounts linked to money-mule activity and cyber-enabled financial fraud.</div></div>
+  <div class="cl"><div><div class="cl-n">05.3</div><div class="cl-lab">Scope</div></div><div class="cl-t">Amends the <b>Operations of Bank Accounts and Money Mules</b> instructions in the KYC Directions, 2025. The consolidated draft covers all commercial banks, including small finance banks, payments banks, regional rural banks and local area banks, and urban cooperative banks. Final directions will issue separately for each class of regulated entity.</div></div>
+  <div class="cl last"><div><div class="cl-n">05.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Comments are due by <span class="red">2 October 2026</span>, through the <b>Connect 2 Regulate</b> section of the RBI website or by e-mail titled "Feedback on Draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026". Clients whose current accounts have been frozen on money-mule suspicion, and banking audit clients, should read the draft SOP now: it will govern how a debit freeze is imposed and how long it may run.</div></div>
+  <div class="secline">Item 06 &middot; FIU-IND notices to VDA service providers <span class="mut">&middot; PMLA &middot; enforcement</span></div>
+  <div class="cl"><div><div class="cl-n">06.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">PIB release dated <b>9 September 2026</b>, Ministry of Finance, on notices issued by the Director, FIU-IND.</div></div>
+  <div class="cl"><div><div class="cl-n">06.2</div><div class="cl-lab">Basis</div></div><div class="cl-t"><b>s.13 of the Prevention of Money-Laundering Act, 2002</b> for the non-compliance notices; <b>s.79(3)(b) of the Information Technology Act, 2000</b> read with <b>rule 3(1)(d) of the IT (Intermediary Guidelines and Digital Media Ethics Code) Amendment Rules, 2025</b> for the takedown of applications and URLs.</div></div>
+  <div class="cl"><div><div class="cl-n">06.3</div><div class="cl-lab">Entities</div></div><div class="cl-t">Fifteen offshore VDA service providers.<div class="cl-li">Weex, Blofin, Rezorex, Bitunix, DigiFinex</div><div class="cl-li">Toobit, XT.com, Latoken, WOO X, Pionex</div><div class="cl-li">ChangeNow, SimpleSwap, Fixedfloat, WhiteBIT, Guardarian</div></div></div>
+  <div class="cl"><div><div class="cl-n">06.4</div><div class="cl-lab">Context</div></div><div class="cl-t">VDA service providers, whether offshore or onshore, were brought within the AML and CFT framework in <b>March 2023</b> and must register with FIU-IND as reporting entities where they exchange VDAs against fiat, transfer VDAs, or hold or administer VDAs or the instruments controlling them.</div></div>
+  <div class="cl last"><div><div class="cl-n">06.5</div><div class="cl-lab red">Action</div></div><div class="cl-t">Clients holding assets on any of these fifteen platforms should retrieve statements and plan an orderly exit <b>now</b>, while the platform is still reachable. After a takedown, recovering trade history is difficult, and that history is still needed for Schedule VDA and for capital-gains computation.</div></div>
+  <div class="secline">Item 07 &middot; FEMA circular rationalisation <span class="mut">&middot; FEMA &middot; withdrawal</span></div>
+  <div class="cl"><div><div class="cl-n">07.1</div><div class="cl-lab">Reference</div></div><div class="cl-t"><b>A.P. (DIR Series) Circular No. 21</b> [RBI/2026-27/254] dated <b>8 September 2026</b>, "Review of Circulars issued under Foreign Exchange Management Act, 1999".</div></div>
+  <div class="cl"><div><div class="cl-n">07.2</div><div class="cl-lab">Basis</div></div><div class="cl-t">The RBI's continuing review of all circulars issued under FEMA since <b>1 June 2000</b>, withdrawing those that have ceased to be operative through subsequent amendment, redundancy, overlap or supersession.</div></div>
+  <div class="cl"><div><div class="cl-n">07.3</div><div class="cl-lab">Withdrawn</div></div><div class="cl-t">Seven A.P. (DIR Series) circulars.<div class="cl-li">No. 17 of 29.09.2015 - ECB policy, rupee-denominated bonds overseas</div><div class="cl-li">No. 25 of 03.09.2014 - ECB in Indian Rupees</div><div class="cl-li">No. 85 of 06.01.2014 - ECB policy, liberalised infrastructure-sector definition</div><div class="cl-li">No. 81 of 24.12.2013 - borrowing and lending in rupees, investment by non-residents in tax-free secured redeemable NCDs</div><div class="cl-li">No. 119 of 26.06.2013 - ECB for import of services, technical know-how and licence fees</div><div class="cl-li">No. 49 of 07.11.2012 - Money Transfer Service Scheme, list of sub-agents</div><div class="cl-li">No. 48 of 06.11.2012 - ECB by SIDBI</div></div></div>
+  <div class="cl"><div><div class="cl-n">07.4</div><div class="cl-lab">Note</div></div><div class="cl-t">Withdrawal removes dead text. It does not revive any earlier position and creates no new obligation.</div></div>
+  <div class="cl last"><div><div class="cl-n">07.5</div><div class="cl-lab red">Action</div></div><div class="cl-t">Re-point any standing FEMA or ECB opinion, sanction note or compliance manual that still cites the seven circulars, so the authority quoted is the instrument currently in force.</div></div>
+  <div class="secline">Item 08 &middot; PSL Third Amendment Directions, 2026 <span class="mut">&middot; RBI &middot; amendment</span></div>
+  <div class="cl"><div><div class="cl-n">08.1</div><div class="cl-lab">Reference</div></div><div class="cl-t"><b>Reserve Bank of India (Priority Sector Lending - Targets and Classification) Third Amendment Directions, 2026</b>, RBI/2026-27/256, FIDD.CO.PSD.BC.No.10/04.09.001/2026-27, dated <b>11 September 2026</b>.</div></div>
+  <div class="cl"><div><div class="cl-n">08.2</div><div class="cl-lab">Background</div></div><div class="cl-t">The Second Amendment Directions of <b>7 August 2026</b> excluded from Adjusted Net Bank Credit any advance made in India against fresh deposits qualifying for CRR and SLR exemption, namely <b>FCNR(B)</b> deposits of minimum three and maximum five years, and <b>NRE term deposits</b> of three years or more, including renewals, mobilised from 8 June 2026 onwards.</div></div>
+  <div class="cl"><div><div class="cl-n">08.3</div><div class="cl-lab">What changed</div></div><div class="cl-t">The closing date of that mobilisation window is amended from <b>30 September 2026</b> to <span class="red">31 August 2026</span>. Item VI in the table at paragraph 6.1 of the PSL Directions, 2025 (updated to 7 August 2026) is modified accordingly, and the cross-reference now runs to the CRR and SLR Fourth Amendment Directions of 25 August 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">08.4</div><div class="cl-lab">Limit</div></div><div class="cl-t">The amount excluded from ANBC cannot exceed the fresh outstanding FCNR(B) and NRE deposits eligible for the exemption.</div></div>
+  <div class="cl last"><div><div class="cl-n">08.5</div><div class="cl-lab red">Action</div></div><div class="cl-t">Banking clients should recompute priority-sector targets: deposits mobilised in <b>September 2026</b> no longer earn the ANBC exclusion, so the PSL base is larger than the August working assumed. Relevant to any NRI deposit campaign priced on the earlier end date.</div></div>
+
+  <div class="secline">Item 09 &middot; Handbook on NRI residential status <span class="mut">&middot; ICAI &middot; publication</span></div>
+  <div class="cl"><div><div class="cl-n">09.1</div><div class="cl-lab">Reference</div></div><div class="cl-t"><b>Handbook on Residential Status for NRIs - Tax and FEMA Aspects</b>, International Taxation Committee, ICAI. Edition <b>July 2026</b>, 165 pages, ISBN 978-93-47892-90-5, published by the Publication and CDS Directorate; basic draft prepared by CA. Uday Ved. The Publication Portal carries no release date against it.</div></div>
+  <div class="cl"><div><div class="cl-n">09.2</div><div class="cl-lab">Why now</div></div><div class="cl-t">The <b>Income-tax Act, 2025</b> restructured and renumbered residence provisions that had stood for more than sixty years. Members must work two statutes in parallel: the 1961 Act for earlier years and the 2025 Act for the years ahead.</div></div>
+  <div class="cl"><div><div class="cl-n">09.3</div><div class="cl-lab">The mapping</div></div><div class="cl-t">Table 2.1 traces each limb of s.6 from the old Act to the new.<div class="cl-li"><b>s.6(2)(a) and 6(2)(b)</b> - the 182-day and 60-day / 365-day tests, formerly s.6(1)(a) and s.6(1)(c)</div><div class="cl-li"><b>s.6(3)</b> - crew of an Indian ship, and the employment-departure carve-out, formerly Explanation 1(a) to s.6(1)</div><div class="cl-li"><b>s.6(4) and 6(5)</b> - the visiting Indian citizen and PIO carve-out and the <b>Rs 15 lakh</b> threshold, formerly Explanation 1(b) to s.6(1)</div><div class="cl-li"><b>s.6(6)</b> - day computation for crew of foreign-bound ships, formerly Explanation 2 to s.6(1)</div><div class="cl-li"><b>s.6(7) and 6(8)</b> - deemed residency, formerly s.6(1A)</div><div class="cl-li"><b>s.6(13)</b> - the not-ordinarily-resident conditions, formerly s.6(6)</div></div></div>
+  <div class="cl"><div><div class="cl-n">09.4</div><div class="cl-lab">Tax against FEMA</div></div><div class="cl-t">Residence under the income-tax law turns on <b>physical presence</b>; residence under FEMA turns on the <b>intention and purpose</b> of the stay. The two may, and often do, give different answers for the same person in the same year. Chapter 10 tabulates the four significant combinations that result, which is the part worth reading first.</div></div>
+  <div class="cl"><div><div class="cl-n">09.5</div><div class="cl-lab">Also covered</div></div><div class="cl-t">Treaty entitlement and foreign tax credit, global mobility and transfer pricing; judicial precedents including the DTAA tie-breaker analysis in <b>Binny Bansal v. DCIT</b> (Bangalore ITAT); the residency rules of six jurisdictions - the <b>United States, UAE, Singapore, Canada, the Netherlands and Australia</b> - each against the relevant DTAA; and worked case studies applying both regimes to the same facts. Scope is individuals only: entities, and NRI investment products and their consequences, are outside it.</div></div>
+  <div class="cl last"><div><div class="cl-n">09.6</div><div class="cl-lab red">Action</div></div><div class="cl-t">Use the Chapter 2 mapping table on returning-Indian, expatriate and seafarer files before quoting any residence section this season, since a 1961-Act citation in a 2025-Act year will now read as wrong. Note the companion <b>Handbook on Safe Harbour Rules</b>, covering safe harbour under the 2025 Act and the Income-tax Rules, 2026 and its interaction with APAs.</div></div>
+
+  <div class="secline">Item 10 &middot; s.258 information sharing with Andhra Pradesh <span class="mut">&middot; Direct Tax</span> <span class="mut">&middot; Record only</span></div>
+  <div class="cl"><div><div class="cl-n">10.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">Two instruments of the same date, same file F.No. 225/84/2024/ITA-II.<div class="cl-li"><b>Notification No. 118/2026</b> [S.O. 5003(E)] dated 9 September 2026</div><div class="cl-li"><b>Order under s.258(1)</b> dated 9 September 2026, the operative implementation order</div></div></div>
+  <div class="cl"><div><div class="cl-n">10.2</div><div class="cl-lab">Basis</div></div><div class="cl-t"><b>s.258(1)(b) of the Income-tax Act, 2025</b>, specifying the Secretary, ITE and C, Government of Andhra Pradesh as an authority to whom taxpayer information may be furnished.</div></div>
+  <div class="cl"><div><div class="cl-n">10.3</div><div class="cl-lab">Mechanism</div></div><div class="cl-t">The state supplies Aadhaar or PAN with the relevant tax year. The Department responds <b>Yes, No or Not Available</b> against a mutually agreed income threshold, rather than disclosing income figures. Where Aadhaar is not linked to a PAN, the reply records that information is unavailable for want of linkage.</div></div>
+  <div class="cl"><div><div class="cl-n">10.4</div><div class="cl-lab">Safeguards</div></div><div class="cl-t">The DGIT (Systems) and the state authority must agree frequency and mode of exchange and execute a <b>memorandum of understanding</b> covering secure transfer, confidentiality, preservation, deletion after use and timelines, with a copy to the relevant CBDT division.</div></div>
+  <div class="cl last"><div><div class="cl-n">10.5</div><div class="cl-lab">Note</div></div><div class="cl-t">No client action. Noted because it shows the shape s.258 sharing is taking: a threshold flag rather than a data dump, and PAN-Aadhaar linkage as the gating condition.</div></div>
+  <div class="secline">Item 11 &middot; LDC and NDC under the 2025 Act <span class="mut">&middot; Direct Tax &middot; portal note</span></div>
+  <div class="cl"><div><div class="cl-n">11.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">TRACES home-page notice, undated, read on <b>12 September 2026</b>. Stated as the portal's current position rather than an instrument issued this week.</div></div>
+  <div class="cl"><div><div class="cl-n">11.2</div><div class="cl-lab">What changed</div></div><div class="cl-t">Lower and nil deduction certificates for <b>Tax Year 2026-27</b> are being issued under the <b>Income-tax Act, 2025</b>, on Form 13 applications filed up to 31 March 2026.</div></div>
+  <div class="cl"><div><div class="cl-n">11.3</div><div class="cl-lab">Which applies</div></div><div class="cl-t">Where an old section corresponds to several sections under the new Act, the portal cites <b>194A</b> and <b>194J(b)</b> as examples, the certificate has been mapped to all relevant new-Act sections so that deductors are not left without cover.</div></div>
+  <div class="cl last"><div><div class="cl-n">11.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Before applying a lower rate, check that the new-Act section shown on the certificate matches the actual nature of the payment. The mapping is automatic and generous, so a certificate may list sections the payment does not attract, and may still miss one that it does.</div></div>
+  <div class="secline">Item 12 &middot; Form 141 correction facility <span class="mut">&middot; Direct Tax &middot; portal note</span></div>
+  <div class="cl"><div><div class="cl-n">12.1</div><div class="cl-lab">Reference</div></div><div class="cl-t">TRACES home-page notice, undated, read on <b>12 September 2026</b>.</div></div>
+  <div class="cl"><div><div class="cl-n">12.2</div><div class="cl-lab">What is live</div></div><div class="cl-t">Correction requests for <b>Schedule A, Schedule B, Schedule C and Schedule D (Cash)</b> of <b>Form No. 141</b> are available on the portal.</div></div>
+  <div class="cl"><div><div class="cl-n">12.3</div><div class="cl-lab">What is not</div></div><div class="cl-t">The correction facility for <b>Schedule D (Kind)</b> is not yet available; the portal states it will be enabled shortly.</div></div>
+  <div class="cl last"><div><div class="cl-n">12.4</div><div class="cl-lab red">Action</div></div><div class="cl-t">Hold any Schedule D (Kind) correction until the facility opens. Do not route the correction through another schedule to force it through, since that creates a second mismatch to unwind later.</div></div>
+
+</div>
+
+<!-- ══════════ PART 3 · ACTION REGISTER ══════════ -->
+<div class="view" id="v-actions">
+
+  <div class="cd-hd"><span>Due</span><span>Action</span><span>Runway</span><span>T-minus</span></div>
+  <div class="cd">
+    <div><div class="cd-date">15 Sep</div><div class="cl-lab">MCA</div></div>
+    <div class="cd-what">Clear every overdue ROC filing under CCFS-2026 before the amnesty window shuts (General Circular 04/2026)</div>
+    <div class="cd-bar"><i class="hot" style="width:96%"></i></div>
+    <div class="cd-t hot">T-3</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">15 Sep</div><div class="cl-lab">Direct Tax</div></div>
+    <div class="cd-what">Pay the second advance-tax instalment for Tax Year 2026-27. Ordinary due date, no relief notified</div>
+    <div class="cd-bar"><i class="hot" style="width:96%"></i></div>
+    <div class="cd-t hot">T-3</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">27 Sep</div><div class="cl-lab">MCA</div></div>
+    <div class="cd-what">File Form AOC-4 for One Person Companies for FY 2025-26 on the V3 portal</div>
+    <div class="cd-bar"><i class="hot" style="width:82%"></i></div>
+    <div class="cd-t hot">T-15</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">30 Sep</div><div class="cl-lab">Direct Tax</div></div>
+    <div class="cd-what">File tax audit reports for AY 2026-27 (Form 3CA / 3CB-3CD). No extension notified</div>
+    <div class="cd-bar"><i class="hot" style="width:78%"></i></div>
+    <div class="cd-t hot">T-18</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">1 Oct</div><div class="cl-lab">Banking law</div></div>
+    <div class="cd-what">Bankers' Books Evidence Act, 2026 takes effect - switch to the new certification for bank records going into evidence</div>
+    <div class="cd-bar"><i class="hot" style="width:77%"></i></div>
+    <div class="cd-t hot">T-19</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">2 Oct</div><div class="cl-lab">RBI</div></div>
+    <div class="cd-what">Send comments on the draft RBI (Know Your Customer) Amendment Directions, 2026 via Connect 2 Regulate or e-mail</div>
+    <div class="cd-bar"><i class="hot" style="width:76%"></i></div>
+    <div class="cd-t hot">T-20</div>
+  </div>
+  <div class="cd">
+    <div><div class="cd-date">31 Oct</div><div class="cl-lab">Direct Tax</div></div>
+    <div class="cd-what">File returns for audit cases for AY 2026-27, and Form 3CEB where a transfer-pricing report is required</div>
+    <div class="cd-bar"><i class="" style="width:41%"></i></div>
+    <div class="cd-t">T-49</div>
+  </div>
+  <div class="cd" style="border-bottom:none">
+    <div><div class="cd-date">31 Dec</div><div class="cl-lab">Direct Tax</div></div>
+    <div class="cd-what">File Form 1 under the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026</div>
+    <div class="cd-bar"><i class="" style="width:5%"></i></div>
+    <div class="cd-t">T-110</div>
+  </div>
+
+  <div class="cd-note"><b>How to read this</b>T-minus counts are as at 12 September 2026, the compile date of this brief. Six of the eight deadlines fall inside the next three weeks, so the register is unusually crowded. The CCFS-2026 amnesty and the second advance-tax instalment both land on <span class="red">15 September</span>; the Bankers' Books Evidence Act commencement and the RBI KYC comment window are new entries from this week. Everything else is carried forward and continues to run.</div>
+
+</div>
+
+<div class="foot">
+  <span><b>S. Triyambaka Patro, CA</b> &middot; YouWe Quest LLP</span>
+</div>
+
+</div>
+
+<script>
+(function(){
+  var html=document.documentElement;
+  var btn=document.getElementById('theme-toggle');
+  var sun=document.getElementById('icon-sun');
+  var moon=document.getElementById('icon-moon');
+  function apply(t){
+    html.setAttribute('data-theme',t);
+    sun.style.display=t==='dark'?'':'none';
+    moon.style.display=t==='light'?'':'none';
+  }
+  apply(localStorage.getItem('theme')||'dark');
+  btn.addEventListener('click',function(){
+    var next=html.getAttribute('data-theme')==='dark'?'light':'dark';
+    localStorage.setItem('theme',next);
+    apply(next);
+  });
+
+  document.querySelectorAll('.tab').forEach(function(t){
+    t.addEventListener('click',function(){
+      document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+      document.querySelectorAll('.view').forEach(function(v){v.classList.remove('on')});
+      t.classList.add('on');
+      document.getElementById('v-'+t.dataset.v).classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
